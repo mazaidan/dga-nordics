@@ -1,4 +1,27 @@
 # News
 
-## 20 December 2026: Our website is launching
-Short summary of the news item.
+## Supporting the Khanduri Laot Cultural Event
+
+DGAS supported the preservation and promotion of the traditional Acehnese maritime ceremony known as Khanduri Laot. One example was an event sponsored by the Chairman of the DGAS Central Board and successfully organised with the support of DGAS on 18 November 2026 in Kuala Penteraja, Pidie Jaya, Aceh. The event was also enlivened by a musical performance from the renowned Acehnese artist Rafly KanDe.
+
+[Source](https://beritamerdeka.net/news/rafly-kande-guncang-khanduri-laot-aceh-penakluk-gelombang-selat-malaka-bukan-penonton/index.html)
+
+---
+
+## Promoting an Acehnese Band on the International Stage
+
+The DGAS Chairman, Mr Sayutinur, contributed by facilitating communication with relevant parties to support the international promotion of the Acehnese band Keubitbit. This initiative helped the band secure an opportunity to perform at the Niagara Jazz Festival 2026 in Canada, one of North America's notable jazz and world music festivals. This was an important opportunity to introduce Acehnese music and cultural heritage to an international audience.
+
+[Source](https://www.acehstandar.com/news/keubitbit-guncang-kanada-bawa-marwah-aceh-ke-panggung-jazz-dunia/index.html)
+
+---
+
+## Promoting Research Collaboration between Finland and Universitas Syiah Kuala, Aceh
+
+Mr Martha Zaidan, a DGAS board member actively involved in research and education and currently working at the University of Helsinki, Finland, hosted a visiting researcher from Universitas Syiah Kuala, Aceh, Dr Kahlil Muchtar, Director of the Computer Vision Lab (COMVISLAB) and a lecturer in the Department of Electrical Engineering.
+
+Dr Kahlil's visit to Finland began with his participation in the IEEE International Conference on Image Processing (ICIP) 2026 in Tampere, where he presented collaborative research involving Universitas Syiah Kuala, the University of Helsinki, and several companies and research institutions from Indonesia and other countries.
+
+Following the conference, Dr Kahlil continued his visit to the University of Helsinki to meet with Mr Martha Zaidan and discuss opportunities to further strengthen research cooperation and academic collaboration between the institutions.
+
+This visit provided an opportunity to build on the existing research collaboration and explore further possibilities for international academic partnerships.
