@@ -1,0 +1,115 @@
+/* Cards in a row (Advisors) */
+.team {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin: 1.5rem 0 2.5rem;
+}
+
+/* One person */
+.member {
+  width: 190px;
+  text-align: center;
+}
+.member img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.member p {
+  margin: 0.2rem 0;
+}
+.member .name {
+  font-weight: 700;
+  font-size: 1.05em;
+  margin-top: 0.8rem;
+}
+.member .role {
+  color: var(--md-primary-fg-color);
+  font-weight: 600;
+}
+.member .country {
+  opacity: 0.7;
+  font-size: 0.9em;
+}
+
+/* Board: Chairperson in the middle and raised */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 190px);
+  justify-content: center;
+  gap: 2rem;
+  margin: 3.5rem 0 2.5rem;
+}
+.board .chair {
+  grid-column: 2;
+  grid-row: 1;
+  transform: translateY(-2rem);
+}
+.board .secretary {
+  grid-column: 1;
+  grid-row: 1;
+}
+.board .treasurer {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+/* On phones: stack everything, Chairperson first */
+@media (max-width: 40em) {
+  .board {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    margin-top: 1.5rem;
+  }
+  .board .chair,
+  .board .secretary,
+  .board .treasurer {
+    grid-column: 1;
+    grid-row: auto;
+    transform: none;
+  }
+}
+
+
+/* Vision & Mission */
+.vm-banner {
+  text-align: center;
+  margin: 1rem 0 2rem;
+}
+.vm-banner img {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+.vm-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.vm-card {
+  padding: 0.5rem 1.5rem 1rem;
+  border-radius: 12px;
+  border-top: 4px solid var(--md-primary-fg-color);
+  background: var(--md-code-bg-color);
+}
+
+/* On phones: stack the cards */
+@media (max-width: 50em) {
+  .vm-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.md-header__button.md-logo img {
+  height: 2.2rem;
+  width: auto;
+}
