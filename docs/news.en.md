@@ -22,9 +22,9 @@ The DGAS Chairman, Mr Sayutinur, contributed by facilitating communication with 
 
 ![Dr Kahlil Muchtar visiting the University of Helsinki](images/news/2026-12-comvislab-visit/visit.jpg){ width="500" }
 
-Mr Martha Zaidan, a DGAS board member actively involved in research and education and currently working at the University of Helsinki, Finland, hosted a visiting researcher from Universitas Syiah Kuala, Aceh, Dr Kahlil Muchtar, Director of the Computer Vision Lab (COMVISLAB) and a lecturer in the Department of Electrical Engineering.
+Dr. Martha Arbayani Zaidan, a DGAS board member actively involved in research and education and currently working at the University of Helsinki, Finland, hosted a visiting researcher from Universitas Syiah Kuala, Aceh, Dr Kahlil Muchtar, Director of the Computer Vision Lab (COMVISLAB) and a lecturer in the Department of Electrical Engineering.
 
-Dr Kahlil's visit to Finland began with his participation in the IEEE International Conference on Image Processing (ICIP) 2026 in Tampere, where he presented collaborative research involving Universitas Syiah Kuala, the University of Helsinki, and several companies and research institutions from Indonesia and other countries.
+Dr Kahlil's visit to Finland began with his participation in the *IEEE International Conference on Image Processing* ([ICIP 2026][https://2026.ieeeicip.org]) in Tampere, where he presented collaborative research involving Universitas Syiah Kuala, the University of Helsinki, and several companies and research institutions from Indonesia and other countries.
 
 Following the conference, Dr Kahlil continued his visit to the University of Helsinki to meet with Mr Martha Zaidan and discuss opportunities to further strengthen research cooperation and academic collaboration between the institutions.
 
