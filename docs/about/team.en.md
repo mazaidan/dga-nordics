@@ -48,6 +48,20 @@ Treasurer
 <div class="team" markdown>
 
 <div class="member" markdown>
+![Martha Arbayani Zaidan](../images/martha-arbayani-zaidan.jpg)
+
+**Martha Arbayani Zaidan**
+{ .name }
+
+Advisor
+{ .role }
+
+🇫🇮 Finland
+{ .country }
+</div>
+
+
+<div class="member" markdown>
 ![Abdul Razaq Ridhwan](../images/abdul-razaq-ridhwan.jpg)
 
 **Abdul Razaq Ridhwan**
@@ -60,17 +74,5 @@ Advisor
 { .country }
 </div>
 
-<div class="member" markdown>
-![Martha Arbayani Zaidan](../images/martha-arbayani-zaidan.jpg)
-
-**Martha Arbayani Zaidan**
-{ .name }
-
-Advisor
-{ .role }
-
-🇫🇮 Finland
-{ .country }
-</div>
 
 </div>

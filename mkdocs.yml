@@ -1,4 +1,5 @@
 site_name: Diaspora Global Aceh - Nordics
+site_url: https://mazaidan.github.io/dga-nordics/
 theme:
   name: material
   logo: images/dgan-logo.png
