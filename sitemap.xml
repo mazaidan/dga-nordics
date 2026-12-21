@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/articles/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/articles/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/articles/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/gallery/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/gallery/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/gallery/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/news/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/news/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/news/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/about/team/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/about/team/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/about/team/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/about/vision-mission/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/about/vision-mission/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/about/vision-mission/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/id/articles/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/articles/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/articles/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/id/gallery/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/gallery/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/gallery/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/id/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/id/news/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/news/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/news/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/id/about/team/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/about/team/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/about/team/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/id/about/vision-mission/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/about/vision-mission/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/about/vision-mission/"/>
+    </url>
+</urlset>
