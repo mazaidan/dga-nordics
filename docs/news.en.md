@@ -148,7 +148,22 @@ The gathering was an opportunity to strengthen ties between the Acehnese diaspor
 
 ---
 
+## Webinar: Exploring the Export Potential of Indonesian Arabica Coffee to the Nordic and Baltic Countries
 
+*7 August 2024*
 
+The Chairman of Diaspora Global Aceh (DGAN), Mr Sayutinur, was one of the speakers at a webinar titled "Exploring the Potential Export of Indonesian Arabica Coffee to the Nordic and Baltic States."
 
+The webinar brought together speakers and participants to discuss opportunities for bringing Indonesian coffee, including Arabica coffee from Aceh, to markets in Northern Europe. Through his participation, Mr Sayutinur shared the perspective of the Acehnese diaspora in the Nordic region and highlighted how the community can help connect producers in Indonesia with buyers abroad.
+
+<div class="photos" markdown>
+
+<figure markdown>
+  ![Speakers at the webinar on Indonesian Arabica coffee exports](images/news/2024-08-webminar/webminar.jpeg)
+  <figcaption>The speakers of the webinar on Indonesian Arabica coffee exports to the Nordic and Baltic countries</figcaption>
+</figure>
+
+</div>
+
+---
 
