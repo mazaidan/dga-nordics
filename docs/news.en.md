@@ -60,12 +60,12 @@ The DGAN board members and advisors live in different countries, so most of thei
 
 *18 November 2026*
 
-DGAS supported the preservation and promotion of the traditional Acehnese maritime ceremony known as Khanduri Laot. One example was an event sponsored by the Chairman of the DGAS Central Board and successfully organised with the support of DGAS on 18 November 2026 in Kuala Penteraja, Pidie Jaya, Aceh. The event was also enlivened by a musical performance from the renowned Acehnese artist Rafly KanDe.
-
 <figure markdown>
   ![Kenduri Laot](images/news/2026-11-kenduri-laut/kenduri-laut.jpeg)
   <figcaption>Khanduri Laot, Kuala Panteraja</figcaption>
 </figure>
+
+DGAS supported the preservation and promotion of the traditional Acehnese maritime ceremony known as Khanduri Laot. One example was an event sponsored by the Chairman of the DGAS Central Board and successfully organised with the support of DGAS on 18 November 2026 in Kuala Penteraja, Pidie Jaya, Aceh. The event was also enlivened by a musical performance from the renowned Acehnese artist Rafly KanDe.
 
 [Source](https://beritamerdeka.net/news/rafly-kande-guncang-khanduri-laot-aceh-penakluk-gelombang-selat-malaka-bukan-penonton/index.html)
 
@@ -75,7 +75,7 @@ DGAS supported the preservation and promotion of the traditional Acehnese mariti
 
 *18 September 2026*
 
-![Dr Kahlil Muchtar visiting the University of Helsinki](images/news/2026-12-comvislab-visit/visit.jpg){ width="500" }
+![Dr Kahlil Muchtar visiting the University of Helsinki](images/news/2026-12-comvislab-visit/visit.jpg){ width="400" }
 
 Dr. Martha Arbayani Zaidan, a DGAS board member actively involved in research and education and currently working at the University of Helsinki, Finland, hosted a visiting researcher from Universitas Syiah Kuala, Aceh, Dr Kahlil Muchtar, Director of the Computer Vision Lab (COMVISLAB) and a lecturer in the Department of Electrical Engineering.
 
@@ -113,12 +113,12 @@ DGAN Secretary General, Mr A. Barliansyah Saleh, is very active in promoting Ind
 
 *July 2026*
 
-The DGAS Chairman, Mr Sayutinur, contributed by facilitating communication with relevant parties to support the international promotion of the Acehnese band Keubitbit. This initiative helped the band secure an opportunity to perform at the Niagara Jazz Festival 2026 in Canada, one of North America's notable jazz and world music festivals. This was an important opportunity to introduce Acehnese music and cultural heritage to an international audience.
-
 <figure markdown>
   ![Aceh band in Canada](images/news/2026-07-Aceh-band/Aceh-band.jpeg)
   <figcaption>Band Kebitbit from Aceh representing Indonesia through music in Toronto, Canada</figcaption>
 </figure>
+
+The DGAS Chairman, Mr Sayutinur, contributed by facilitating communication with relevant parties to support the international promotion of the Acehnese band Keubitbit. This initiative helped the band secure an opportunity to perform at the Niagara Jazz Festival 2026 in Canada, one of North America's notable jazz and world music festivals. This was an important opportunity to introduce Acehnese music and cultural heritage to an international audience.
 
 [Source](https://www.acehstandar.com/news/keubitbit-guncang-kanada-bawa-marwah-aceh-ke-panggung-jazz-dunia/index.html)
 
