@@ -2,7 +2,7 @@
 
 <div class="vm-banner" markdown>
 
-![Map of Aceh](../images/aceh-map2.jpeg)
+![Map of Aceh](../images/aceh-map2.jpeg){ width="600" }
 
 </div>
 
