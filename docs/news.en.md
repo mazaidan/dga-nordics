@@ -74,7 +74,7 @@ This visit provided an opportunity to build on the existing research collaborati
 
 ## Silaturahim in Oslo with the Indonesian Ambassador and UMINOR
 
-*Date: 13 March 2026*
+*13 March 2026*
 
 The Acehnese Diaspora Global Aceh - Nordics (DGAN) held a silaturahim gathering in Oslo, Norway, at Wisma Indonesia. DGAN was represented by Ustadz Abdul Razzaq Ridhwan and A. Barliansyah Saleh. They were joined by the Indonesian Ambassador to Norway, Mr Teuku Faizasyah, who is also from Aceh, and by members of Ukhuwah Muslim i Norge (UMINOR).
 
