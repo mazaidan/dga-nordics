@@ -81,7 +81,7 @@ DGAN Secretary General, Mr A. Barliansyah Saleh, is very active in promoting Ind
 <div class="photos" markdown>
 
 <figure markdown>
-  ![Introducing Acehnese cuisine at the Norak Festival](images/news/2025-08-Norak-festival.jpeg)
+  ![Introducing Acehnese cuisine at the Norak Festival](images/news/2025-08-Norak-festival/Norak-festival.jpeg)
   <figcaption>Introducing Acehnese cuisine at the Norak Festival, 25 August 2025</figcaption>
 </figure>
 
