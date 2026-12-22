@@ -83,13 +83,13 @@ The gathering was an opportunity to strengthen ties between the Acehnese diaspor
 <div class="photos" markdown>
 
 <figure markdown>
-  ![Silaturahim at Wisma Indonesia, Oslo](images/news/2026-03-uminor/photo1.jpeg)
-  <figcaption>Add a caption here</figcaption>
+  ![Silaturahim at Wisma Indonesia, Oslo](images/news/2026-03-uminor/uminor1.jpeg)
+  <figcaption>With Mr. Ambassador and Indonesian community in Oslo</figcaption>
 </figure>
 
 <figure markdown>
-  ![Silaturahim at Wisma Indonesia, Oslo](images/news/2026-03-uminor/photo2.jpeg)
-  <figcaption>Add a caption here</figcaption>
+  ![Silaturahim at Wisma Indonesia, Oslo](images/news/2026-03-uminor/uminor2.jpeg)
+  <figcaption>Ready for dinner</figcaption>
 </figure>
 
 </div>
