@@ -136,3 +136,19 @@
   font-size: 0.8em;
   opacity: 0.75;
 }
+
+.photo-single {
+  margin: 1.5rem auto;
+  max-width: 640px;
+  text-align: center;
+}
+.photo-single img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.photo-single figcaption {
+  font-size: 0.85em;
+  opacity: 0.75;
+  margin-top: 0.4rem;
+}

@@ -158,11 +158,10 @@ The webinar brought together speakers and participants to discuss opportunities 
 
 <div class="photos" markdown>
 
-<figure markdown>
+<figure class="photo-single" markdown>
   ![Speakers at the webinar on Indonesian Arabica coffee exports](images/news/2024-08-webminar/webminar.jpeg)
   <figcaption>The speakers of the webinar on Indonesian Arabica coffee exports to the Nordic and Baltic countries</figcaption>
 </figure>
-
 </div>
 
 ---
