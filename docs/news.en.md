@@ -6,7 +6,7 @@
 
 The DGAN board members and advisors live in different countries, so most of their communication takes place online. Whenever their schedules allow, however, they meet in person to strengthen their bonds (*silaturahim*). During these meetings, they discuss the DGAN organization and how it can contribute to Aceh.
 
-**In Helsinki**, Martha Zaidan met A. Barliansyah Saleh (Abar).
+**In Helsinki**, Martha A. Zaidan met A. Barliansyah Saleh (Abar).
 
 <div class="photos" markdown>
 
@@ -17,7 +17,7 @@ The DGAN board members and advisors live in different countries, so most of thei
 
 </div>
 
-**In Stockholm**, Sayutinur met Martha Zaidan, Said Irfan, A. Barliansyah Saleh, and Abdul Razzak.
+**In Stockholm**, Sayutinur met Martha Zaidan, Said Irfan, A. Barliansyah Saleh, and Abdul Razzak Ridhwan.
 
 <div class="photos" markdown>
 
@@ -38,18 +38,18 @@ The DGAN board members and advisors live in different countries, so most of thei
 
 <figure markdown>
   ![Sayutinur and Abdul Razzak](images/news/2026-00-silaturahim-DGA-pengurus/Sayutinur-AbdulRazzaq.jpeg)
-  <figcaption>Sayutinur and Abdul Razzak</figcaption>
+  <figcaption>Sayutinur and Abdul Razzak Ridhwan</figcaption>
 </figure>
 
 </div>
 
-**In Oslo**, A. Barliansyah Saleh (Abar) met Abdul Razzak.
+**In Oslo**, A. Barliansyah Saleh (Abar) met Abdul Razzak Ridhwan.
 
 <div class="photos" markdown>
 
 <figure markdown>
   ![Abar and Abdul Razzak in Oslo](images/news/2026-00-silaturahim-DGA-pengurus/Abar-AbdulRazzaq.jpeg)
-  <figcaption>Abar and Abdul Razzak</figcaption>
+  <figcaption>Abar and Abdul Razzak Ridhwan</figcaption>
 </figure>
 
 </div>
@@ -65,7 +65,7 @@ The DGAN board members and advisors live in different countries, so most of thei
   <figcaption>Khanduri Laot, Kuala Panteraja</figcaption>
 </figure>
 
-DGAS supported the preservation and promotion of the traditional Acehnese maritime ceremony known as Khanduri Laot. One example was an event sponsored by the Chairman of the DGAS Central Board and successfully organised with the support of DGAS on 18 November 2026 in Kuala Penteraja, Pidie Jaya, Aceh. The event was also enlivened by a musical performance from the renowned Acehnese artist Rafly KanDe.
+DGAS supported the preservation and promotion of the traditional Acehnese maritime ceremony known as "Khanduri Laot". One example was an event sponsored by the Chairman of the DGAS Central Board and successfully organised with the support of DGAS on 18 November 2026 in Kuala Penteraja, Pidie Jaya, Aceh. The event was also enlivened by a musical performance from the renowned Acehnese artist Rafly KanDe.
 
 [Source](https://beritamerdeka.net/news/rafly-kande-guncang-khanduri-laot-aceh-penakluk-gelombang-selat-malaka-bukan-penonton/index.html)
 
@@ -91,7 +91,7 @@ This visit provided an opportunity to build on the existing research collaborati
 
 *25 August 2025 and 23 May 2026*
 
-DGAN Secretary General, Mr A. Barliansyah Saleh, is very active in promoting Indonesian cuisine to the Norwegian public. On 25 August 2025, he and his family introduced Indonesian food at the Norak Festival. On 23 May 2026, he also took part in promoting Acehnese cuisine at the Indonesian Bazaar.
+DGAS Secretary General, Mr A. Barliansyah Saleh, is very active in promoting Indonesian cuisine to the Norwegian public. On 25 August 2025, he and his family introduced Indonesian food at the Norak Festival. On 23 May 2026, he also took part in promoting Acehnese cuisine at the Indonesian Bazaar.
 
 <div class="photos" markdown>
 
@@ -128,7 +128,7 @@ The DGAS Chairman, Mr Sayutinur, contributed by facilitating communication with 
 
 *13 March 2026*
 
-The Acehnese Diaspora Global Aceh - Nordics (DGAN) held a silaturahim gathering in Oslo, Norway, at Wisma Indonesia. DGAN was represented by Ustadz Abdul Razzaq Ridhwan and A. Barliansyah Saleh. They were joined by the Indonesian Ambassador to Norway, Mr Teuku Faizasyah, who is also from Aceh, and by members of Ukhuwah Muslim i Norge (UMINOR).
+The Acehnese Diaspora Global Aceh - Scandinavia (DGAS) held a silaturahim gathering in Oslo, Norway, at Wisma Indonesia. DGAS was represented by Ustadz Abdul Razzaq Ridhwan and A. Barliansyah Saleh. They were joined by the Indonesian Ambassador to Norway, Mr Teuku Faizasyah, who is also from Aceh, and by members of Ukhuwah Muslim i Norge (UMINOR).
 
 The gathering was an opportunity to strengthen ties between the Acehnese diaspora, the Indonesian embassy, and the local Muslim community in Norway.
 
