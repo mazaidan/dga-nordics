@@ -72,6 +72,21 @@ This visit provided an opportunity to build on the existing research collaborati
 
 ---
 
+## Promoting an Acehnese Band on the International Stage
+
+*July 2026*
+
+The DGAS Chairman, Mr Sayutinur, contributed by facilitating communication with relevant parties to support the international promotion of the Acehnese band Keubitbit. This initiative helped the band secure an opportunity to perform at the Niagara Jazz Festival 2026 in Canada, one of North America's notable jazz and world music festivals. This was an important opportunity to introduce Acehnese music and cultural heritage to an international audience.
+
+<figure markdown>
+  ![Aceh band in Canada](images/news/2026-07-Aceh-band/Aceh-band.jpeg)
+  <figcaption>Band Kebitbit from Aceh representing Indonesia through music in Toronto, Canada</figcaption>
+</figure>
+
+[Source](https://www.acehstandar.com/news/keubitbit-guncang-kanada-bawa-marwah-aceh-ke-panggung-jazz-dunia/index.html)
+
+---
+
 ## Promoting Indonesian Cuisine to the Norwegian Public
 
 *25 August 2025 and 23 May 2026*
@@ -126,11 +141,5 @@ DGAS supported the preservation and promotion of the traditional Acehnese mariti
 
 ---
 
-## Promoting an Acehnese Band on the International Stage
 
-The DGAS Chairman, Mr Sayutinur, contributed by facilitating communication with relevant parties to support the international promotion of the Acehnese band Keubitbit. This initiative helped the band secure an opportunity to perform at the Niagara Jazz Festival 2026 in Canada, one of North America's notable jazz and world music festivals. This was an important opportunity to introduce Acehnese music and cultural heritage to an international audience.
-
-[Source](https://www.acehstandar.com/news/keubitbit-guncang-kanada-bawa-marwah-aceh-ke-panggung-jazz-dunia/index.html)
-
----
 
