@@ -56,6 +56,46 @@ The DGAN board members and advisors live in different countries, so most of thei
 
 ---
 
+## Promoting Research Collaboration between Finland and Universitas Syiah Kuala, Aceh
+
+*18 September 2026*
+
+![Dr Kahlil Muchtar visiting the University of Helsinki](images/news/2026-12-comvislab-visit/visit.jpg){ width="500" }
+
+Dr. Martha Arbayani Zaidan, a DGAS board member actively involved in research and education and currently working at the University of Helsinki, Finland, hosted a visiting researcher from Universitas Syiah Kuala, Aceh, Dr Kahlil Muchtar, Director of the Computer Vision Lab (COMVISLAB) and a lecturer in the Department of Electrical Engineering.
+
+Dr Kahlil's visit to Finland began with his participation in the *IEEE International Conference on Image Processing* ([ICIP 2026](https://2026.ieeeicip.org)) in Tampere, where he presented collaborative research involving Universitas Syiah Kuala, the University of Helsinki, and several companies and research institutions from Indonesia and other countries.
+
+Following the conference, Dr Kahlil continued his visit to the University of Helsinki to meet with Mr Martha Zaidan and discuss opportunities to further strengthen research cooperation and academic collaboration between the institutions.
+
+This visit provided an opportunity to build on the existing research collaboration and explore further possibilities for international academic partnerships.
+
+---
+
+## Silaturahim in Oslo with the Indonesian Ambassador and UMINOR
+
+*Date: 13 March 2026*
+
+The Acehnese Diaspora Global Aceh - Nordics (DGAN) held a silaturahim gathering in Oslo, Norway, at Wisma Indonesia. DGAN was represented by Ustadz Abdul Razzaq Ridhwan and A. Barliansyah Saleh. They were joined by the Indonesian Ambassador to Norway, Mr Teuku Faizasyah, who is also from Aceh, and by members of Ukhuwah Muslim i Norge (UMINOR).
+
+The gathering was an opportunity to strengthen ties between the Acehnese diaspora, the Indonesian embassy, and the local Muslim community in Norway.
+
+<div class="photos" markdown>
+
+<figure markdown>
+  ![Silaturahim at Wisma Indonesia, Oslo](images/news/2026-03-uminor/photo1.jpeg)
+  <figcaption>Add a caption here</figcaption>
+</figure>
+
+<figure markdown>
+  ![Silaturahim at Wisma Indonesia, Oslo](images/news/2026-03-uminor/photo2.jpeg)
+  <figcaption>Add a caption here</figcaption>
+</figure>
+
+</div>
+
+---
+
 ## Supporting the Khanduri Laot Cultural Event
 
 DGAS supported the preservation and promotion of the traditional Acehnese maritime ceremony known as Khanduri Laot. One example was an event sponsored by the Chairman of the DGAS Central Board and successfully organised with the support of DGAS on 18 November 2026 in Kuala Penteraja, Pidie Jaya, Aceh. The event was also enlivened by a musical performance from the renowned Acehnese artist Rafly KanDe.
@@ -72,16 +112,3 @@ The DGAS Chairman, Mr Sayutinur, contributed by facilitating communication with 
 
 ---
 
-## Promoting Research Collaboration between Finland and Universitas Syiah Kuala, Aceh
-
-*18 September 2026*
-
-![Dr Kahlil Muchtar visiting the University of Helsinki](images/news/2026-12-comvislab-visit/visit.jpg){ width="500" }
-
-Dr. Martha Arbayani Zaidan, a DGAS board member actively involved in research and education and currently working at the University of Helsinki, Finland, hosted a visiting researcher from Universitas Syiah Kuala, Aceh, Dr Kahlil Muchtar, Director of the Computer Vision Lab (COMVISLAB) and a lecturer in the Department of Electrical Engineering.
-
-Dr Kahlil's visit to Finland began with his participation in the *IEEE International Conference on Image Processing* ([ICIP 2026](https://2026.ieeeicip.org)) in Tampere, where he presented collaborative research involving Universitas Syiah Kuala, the University of Helsinki, and several companies and research institutions from Indonesia and other countries.
-
-Following the conference, Dr Kahlil continued his visit to the University of Helsinki to meet with Mr Martha Zaidan and discuss opportunities to further strengthen research cooperation and academic collaboration between the institutions.
-
-This visit provided an opportunity to build on the existing research collaboration and explore further possibilities for international academic partnerships.
