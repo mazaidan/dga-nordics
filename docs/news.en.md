@@ -2,7 +2,7 @@
 
 ## Board and Advisors Meet in Person for Silaturahim
 
-*Date: add here, for example 12 October 2026*
+*Date: during 2025 and 2026*
 
 The DGAN board members and advisors live in different countries, so most of their communication takes place online. Whenever their schedules allow, however, they meet in person to strengthen their bonds (*silaturahim*). During these meetings, they discuss the DGAN organization and how it can contribute to Aceh.
 
@@ -39,6 +39,17 @@ The DGAN board members and advisors live in different countries, so most of thei
 <figure markdown>
   ![Sayutinur and Abdul Razzak](images/news/2026-00-silaturahim-DGA-pengurus/Sayutinur-AbdulRazzaq.jpeg)
   <figcaption>Sayutinur and Abdul Razzak</figcaption>
+</figure>
+
+</div>
+
+**In Oslo**, A. Barliansyah Saleh (Abar) met Abdul Razzak.
+
+<div class="photos" markdown>
+
+<figure markdown>
+  ![Abar and Abdul Razzak in Oslo](images/news/2026-00-silaturahim-DGA-pengurus/Abar-AbdulRazzaq.jpeg)
+  <figcaption>Abar and Abdul Razzak</figcaption>
 </figure>
 
 </div>
