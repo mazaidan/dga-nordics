@@ -72,6 +72,28 @@ This visit provided an opportunity to build on the existing research collaborati
 
 ---
 
+## Promoting Indonesian Cuisine to the Norwegian Public
+
+*25 August 2025 and 23 May 2026*
+
+DGAN Secretary General, Mr A. Barliansyah Saleh, is very active in promoting Indonesian cuisine to the Norwegian public. On 25 August 2025, he and his family introduced Indonesian food at the Norak Festival. On 23 May 2026, he also took part in promoting Acehnese cuisine at the Indonesian Bazaar.
+
+<div class="photos" markdown>
+
+<figure markdown>
+  ![Introducing Acehnese cuisine at the Norak Festival](images/news/2025-08-Norak-festival.jpeg)
+  <figcaption>Introducing Acehnese cuisine at the Norak Festival, 25 August 2025</figcaption>
+</figure>
+
+<figure markdown>
+  ![Introducing Acehnese cuisine at the Indonesian Bazaar](images/news/2026-05-Indonesia-bazaar/Indonesian_bazaar.jpeg)
+  <figcaption>Introducing Acehnese cuisine at the Indonesian Bazaar, 23 May 2026</figcaption>
+</figure>
+
+</div>
+
+---
+
 ## Silaturahim in Oslo with the Indonesian Ambassador and UMINOR
 
 *13 March 2026*
