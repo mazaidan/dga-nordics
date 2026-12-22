@@ -1,5 +1,50 @@
 # News
 
+## Board and Advisors Meet in Person for Silaturahim
+
+*Date: add here, for example 12 October 2026*
+
+The DGAN board members and advisors live in different countries, so most of their communication takes place online. Whenever their schedules allow, however, they meet in person to strengthen their bonds (*silaturahim*). During these meetings, they discuss the DGAN organization and how it can contribute to Aceh.
+
+**In Helsinki**, Martha Zaidan met A. Barliansyah Saleh (Abar).
+
+<div class="photos" markdown>
+
+<figure markdown>
+  ![Martha Zaidan and Abar in Helsinki](images/news/2026-00-silaturahim-DGA-pengurus/Martha-Abar.jpeg)
+  <figcaption>Martha Zaidan and Abar</figcaption>
+</figure>
+
+</div>
+
+**In Stockholm**, Sayutinur met Martha Zaidan, Said Irfan, A. Barliansyah Saleh, and Abdul Razzak.
+
+<div class="photos" markdown>
+
+<figure markdown>
+  ![Sayutinur and Martha Zaidan](images/news/2026-00-silaturahim-DGA-pengurus/Martha-Sayutinur.jpeg)
+  <figcaption>Sayutinur and Martha Zaidan</figcaption>
+</figure>
+
+<figure markdown>
+  ![Sayutinur and Said Irfan](images/news/2026-00-silaturahim-DGA-pengurus/Sayutinur-Said.jpeg)
+  <figcaption>Sayutinur and Said Irfan</figcaption>
+</figure>
+
+<figure markdown>
+  ![Sayutinur and Abar](images/news/2026-00-silaturahim-DGA-pengurus/Sayutinur-Abar.jpeg)
+  <figcaption>Sayutinur and Abar</figcaption>
+</figure>
+
+<figure markdown>
+  ![Sayutinur and Abdul Razzak](images/news/2026-00-silaturahim-DGA-pengurus/Sayutinur-AbdulRazzaq.jpeg)
+  <figcaption>Sayutinur and Abdul Razzak</figcaption>
+</figure>
+
+</div>
+
+---
+
 ## Supporting the Khanduri Laot Cultural Event
 
 DGAS supported the preservation and promotion of the traditional Acehnese maritime ceremony known as Khanduri Laot. One example was an event sponsored by the Chairman of the DGAS Central Board and successfully organised with the support of DGAS on 18 November 2026 in Kuala Penteraja, Pidie Jaya, Aceh. The event was also enlivened by a musical performance from the renowned Acehnese artist Rafly KanDe.
