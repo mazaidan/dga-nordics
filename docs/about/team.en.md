@@ -5,7 +5,7 @@
 <div class="board" markdown>
 
 <div class="member chair" markdown>
-![Sayutinur](../images/team/sayutinur.jpg){ .fit-photo}
+![Sayutinur](../images/team/sayutinur.png){ .fit-photo}
 
 **Sayutinur**
 { .name }
