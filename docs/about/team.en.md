@@ -39,7 +39,7 @@ General Secretary
 🇳🇴 Norway
 { .country }
 
-Short biography coming soon.
+Born in Banda Aceh. Oil & gas professionals expert. Advisor in reservoir engineering in DNO ASA headquarters in Oslo, Norway.
 { .bio-short }
 
 <details markdown>
