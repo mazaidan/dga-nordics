@@ -122,6 +122,20 @@ The DGAS Chairman, Mr Sayutinur, contributed by facilitating communication with 
 
 [Source](https://www.acehstandar.com/news/keubitbit-guncang-kanada-bawa-marwah-aceh-ke-panggung-jazz-dunia/index.html)
 
+
+---
+
+## DGAN Treasurer Meets Telkomsel Vice President in Stockholm
+
+*30 June 2026*
+
+Diaspora Global Aceh (DGAN) Treasurer, Mr Said Irfan, met Mr Nizar Fuadi, Vice President of Telkomsel, Indonesia's largest mobile telecommunications provider, in Stockholm. The meeting took place during Mr Fuadi's visit to Ericsson Sweden, a global leader in telecommunications technology. It was an opportunity to exchange views on digital connectivity and technology, and to strengthen ties between the Indonesian diaspora in the Nordics and Indonesia's technology sector.
+
+<figure class="photo-single" markdown>
+  ![Said Irfan meeting Telkomsel Vice President Nizar Fuadi in Stockholm](images/news/2026-06-VP-Telkomsel/VP-Telkomsel.jpeg)
+  <figcaption>Mr Said Irfan, DGAN Treasurer, with Mr Nizar Fuadi, Vice President of Telkomsel, in Stockholm</figcaption>
+</figure>
+
 ---
 
 ## Silaturahim in Oslo with the Indonesian Ambassador and UMINOR
@@ -145,6 +159,43 @@ The gathering was an opportunity to strengthen ties between the Acehnese diaspor
 </figure>
 
 </div>
+
+---
+
+## DGAN Treasurer Gives Guest Lecture at Universitas Indonesia
+
+*13 August 2025*
+
+Diaspora Global Aceh (DGAN) Treasurer, Mr Said Irfan, delivered a guest lecture to students of the Master of Management programme at the Faculty of Economics and Business, Universitas Indonesia (UI). His talk, titled "Business Transformation & Innovation in the Age of AI," explored how artificial intelligence is reshaping the way organisations operate and compete, and what leaders need to do to adapt. Drawing on his international professional experience, he shared practical insights with the students, who are preparing for leadership roles in business.
+
+At the end of the session, the programme presented him with a plaque in appreciation of his contribution.
+
+<div class="photos wide" markdown>
+
+<figure markdown>
+  ![Said Irfan delivering a guest lecture at Universitas Indonesia](images/news/2025-08-MMUI/MMUI1.jpeg)
+  <figcaption>Mr Said Irfan delivering his guest lecture at Universitas Indonesia</figcaption>
+</figure>
+
+<figure markdown>
+  ![Said Irfan receiving a plaque of appreciation](images/news/2025-08-MMUI/MMUI2.jpeg)
+  <figcaption>Mr Said Irfan receiving a plaque of appreciation for his lecture</figcaption>
+</figure>
+
+</div>
+
+---
+
+## DGAN Treasurer Meets Indonesia's Deputy Minister of Communication and Digital Affairs
+
+*1 August 2025*
+
+Diaspora Global Aceh (DGAN) Treasurer, Mr Said Irfan, met Indonesia's Deputy Minister of Communication and Digital Affairs, Mr Nezar Patria, in Jakarta as part of a silaturahim visit with the Indonesian diaspora working in technology. The two discussed the artificial intelligence (AI) value chain and the importance of Indonesia playing an active role in it. The Deputy Minister also shared his views on the valuable contribution that the diaspora can make to the country's development in this field.
+
+<figure class="photo-single" markdown>
+  ![Said Irfan meeting Deputy Minister Nezar Patria in Jakarta](images/news/2025-08-wamen/wamen.jpeg)
+  <figcaption>Mr Said Irfan, DGAN Treasurer, with Deputy Minister Nezar Patria in Jakarta</figcaption>
+</figure>
 
 ---
 
