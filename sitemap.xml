@@ -29,6 +29,13 @@
         <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/news/"/>
     </url>
     <url>
+        <loc>https://mazaidan.github.io/dga-nordics/about/contact/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/about/contact/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/about/contact/"/>
+    </url>
+    <url>
         <loc>https://mazaidan.github.io/dga-nordics/about/team/</loc>
         <lastmod>2026-12-26</lastmod>
         <changefreq>daily</changefreq>
@@ -90,6 +97,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/news/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/news/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/id/about/contact/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/about/contact/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/about/contact/"/>
     </url>
     <url>
         <loc>https://mazaidan.github.io/dga-nordics/id/about/team/</loc>
