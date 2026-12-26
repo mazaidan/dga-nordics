@@ -1,6 +1,6 @@
 # News
 
-## Board and Advisors Meet in Person for Silaturahim
+## Board and Advisors meet in Person for Silaturahim
 
 *Date: during 2025 and 2026*
 
