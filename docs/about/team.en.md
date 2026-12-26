@@ -5,7 +5,7 @@
 <div class="board" markdown>
 
 <div class="member chair" markdown>
-![Sayutinur](../images/sayutinur.jpg)
+![Sayutinur](../images/team/sayutinur.jpg){ .fit-photo}
 
 **Sayutinur**
 { .name }
@@ -15,10 +15,20 @@ Chairperson
 
 🇸🇪 Sweden
 { .country }
+
+Born in Panteraja, Pidie Jaya, Aceh. Law graduate and Senior Marketing Staff member at JYSK (ICA Maxi). Promotes Indonesian specialty coffee in the Nordic market.
+{ .bio-short }
+
+<details markdown>
+<summary>Read more</summary>
+
+Sayutinur was born in Panteraja, Pidie Jaya, Aceh. He holds a law degree from Universitas Esa Unggul in Jakarta, Indonesia, and works as a Senior Marketing Staff member at JYSK (ICA Maxi). Alongside his career, he is committed to promoting Indonesian specialty coffee across Europe, with a particular focus on the Nordic market. He is also an advocate for the micro-scale creative economy in Aceh, supporting local entrepreneurs and creators. In his free time, he enjoys playing chess.
+
+</details>
 </div>
 
 <div class="member secretary" markdown>
-![A. Barliansyah Saleh](../images/barliansyah-saleh.jpg)
+![A. Barliansyah Saleh](../images/team/barliansyah-saleh.jpg)
 
 **A. Barliansyah Saleh**
 { .name }
@@ -28,10 +38,20 @@ General Secretary
 
 🇳🇴 Norway
 { .country }
+
+Short biography coming soon.
+{ .bio-short }
+
+<details markdown>
+<summary>Read more</summary>
+
+Full biography coming soon.
+
+</details>
 </div>
 
 <div class="member treasurer" markdown>
-![Said Irfan](../images/said-irfan.jpg)
+![Said Irfan](../images/team/said-irfan.jpg)
 
 **Said Irfan**
 { .name }
@@ -41,6 +61,16 @@ Treasurer
 
 🇸🇪 Sweden
 { .country }
+
+Short biography coming soon.
+{ .bio-short }
+
+<details markdown>
+<summary>Read more</summary>
+
+Full biography coming soon.
+
+</details>
 </div>
 
 </div>
@@ -50,7 +80,7 @@ Treasurer
 <div class="team" markdown>
 
 <div class="member" markdown>
-![Martha Arbayani Zaidan](../images/martha-arbayani-zaidan.jpg)
+![Martha Arbayani Zaidan](../images/team/martha-arbayani-zaidan.jpg)
 
 **Martha Arbayani Zaidan**
 { .name }
@@ -58,12 +88,25 @@ Treasurer
 Advisor
 { .role }
 
+*Specialized in:* IT, Research & Development
+{ .specialty }
+
 🇫🇮 Finland
 { .country }
+
+Short biography coming soon.
+{ .bio-short }
+
+<details markdown>
+<summary>Read more</summary>
+
+Full biography coming soon.
+
+</details>
 </div>
 
 <div class="member" markdown>
-![Abdul Razaq Ridhwan](../images/abdul-razaq-ridhwan.jpg)
+![Abdul Razaq Ridhwan](../images/team/abdul-razaq-ridhwan.jpg)
 
 **Abdul Razaq Ridhwan**
 { .name }
@@ -71,25 +114,21 @@ Advisor
 Advisor
 { .role }
 
+*Specialized in:* Religious Affairs and Social & Community Affairs
+{ .specialty }
+
 🇳🇴 Norway
 { .country }
-</div>
 
-</div>
+Short biography coming soon.
+{ .bio-short }
 
-## Biographies
+<details markdown>
+<summary>Read more</summary>
 
-<div class="bio" markdown>
+Full biography coming soon.
 
-![Sayutinur](../images/sayutinur.jpg)
-
-<div class="bio-text" markdown>
-
-### Sayutinur
-*Chairperson*
-
-Sayutinur was born in Panteraja, Pidie Jaya, Aceh. He holds a degree from the Faculty of Law at Universitas Esa Unggul in Jakarta, Indonesia, and works as a Senior Marketing Staff member at JYSK (ICA Maxi). Alongside his career, he is dedicated to promoting Indonesian specialty coffee across Europe, with a particular focus on the Nordic market. He is also an advocate for the micro-scale creative economy in Aceh, supporting local entrepreneurs and creators. In his free time, he enjoys playing chess.
-
+</details>
 </div>
 
 </div>

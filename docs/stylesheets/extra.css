@@ -1,25 +1,24 @@
-/* ============ Team: cards in a row (Advisors) ============ */
-.team {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2rem;
-  margin: 1.5rem 0 2.5rem;
-}
+/* =====================================================
+   TEAM PAGE
+   ===================================================== */
 
-/* One person (card) */
+/* ---- One person (card), used in Board and Advisors ---- */
 .member {
-  width: 190px;
+  width: 240px;
   text-align: center;
 }
 .member img {
   width: 150px;
   height: 150px;
-  object-fit: cover;
-  object-position: center top;
+  object-fit: cover;            /* fills the circle, crops the edges */
+  object-position: center top;  /* keeps the head visible */
   border-radius: 50%;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+/* Add { .fit-photo } to a photo to show the WHOLE picture inside the circle */
+.member img.fit-photo {
+  object-fit: contain;
+  background: var(--md-default-fg-color--lightest);
 }
 .member p {
   margin: 0.2rem 0;
@@ -37,14 +36,49 @@
   opacity: 0.7;
   font-size: 0.9em;
 }
+.member .specialty {
+  font-size: 0.85em;
+  margin-top: 0.4rem;
+  line-height: 1.4;
+}
+.member .bio-short {
+  font-size: 0.8em;
+  text-align: left;
+  margin-top: 0.7rem;
+  line-height: 1.5;
+}
+.member details {
+  font-size: 0.8em;
+  text-align: left;
+  margin-top: 0.3rem;
+}
+.member summary {
+  cursor: pointer;
+  color: var(--md-primary-fg-color);
+  font-weight: 600;
+}
 
-/* ============ Team: Board (Chairperson in the middle, raised) ============ */
-.board {
-  display: grid;
-  grid-template-columns: repeat(3, 190px);
+/* ---- Advisors: cards in a centered row ---- */
+.team {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 2rem;
-  margin: 3.5rem 0 2.5rem;
+  margin: 1.5rem 0 2.5rem;
+}
+
+/* ---- Board: Chairperson in the middle and raised ---- */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  max-width: 820px;
+  margin: 3.5rem auto 2.5rem;
+  align-items: start;
+}
+.board .member {
+  width: auto;
 }
 .board .chair {
   grid-column: 2;
@@ -60,12 +94,16 @@
   grid-row: 1;
 }
 
-/* On phones: stack the board, Chairperson first */
-@media (max-width: 40em) {
+/* ---- Board on phones and small tablets: one column, Chairperson first ---- */
+@media (max-width: 45em) {
   .board {
     grid-template-columns: 1fr;
     justify-items: center;
     margin-top: 1.5rem;
+  }
+  .board .member {
+    width: 100%;
+    max-width: 320px;
   }
   .board .chair,
   .board .secretary,
@@ -76,33 +114,9 @@
   }
 }
 
-/* ============ Team: biography (photo left, text right) ============ */
-.bio {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.5rem;
-  align-items: flex-start;
-  margin: 1.5rem 0 2.5rem;
-}
-.bio > p {
-  flex: 0 0 240px;
-  margin: 0;
-}
-.bio img {
-  width: 100%;
-  height: auto;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-}
-.bio-text {
-  flex: 1;
-  min-width: 260px;
-}
-.bio-text h3 {
-  margin-top: 0;
-}
-
-/* ============ Vision & Mission ============ */
+/* =====================================================
+   VISION & MISSION PAGE
+   ===================================================== */
 .vm-banner {
   text-align: center;
   margin: 1rem 0 2rem;
@@ -114,7 +128,6 @@
   border-radius: 12px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
 }
-
 .vm-cards {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -127,14 +140,17 @@
   border-top: 4px solid var(--md-primary-fg-color);
   background: var(--md-code-bg-color);
 }
-
 @media (max-width: 50em) {
   .vm-cards {
     grid-template-columns: 1fr;
   }
 }
 
-/* ============ News: several photos in a row ============ */
+/* =====================================================
+   NEWS PAGE
+   ===================================================== */
+
+/* ---- Several photos in a row ---- */
 .photos {
   display: flex;
   flex-wrap: wrap;
@@ -158,7 +174,7 @@
   opacity: 0.75;
 }
 
-/* ============ News: one large photo ============ */
+/* ---- One large photo ---- */
 .md-typeset .photo-single {
   width: 100%;
   max-width: 800px;
@@ -174,4 +190,23 @@
   font-size: 0.85em;
   opacity: 0.75;
   margin-top: 0.4rem;
+}
+
+
+/* =====================================================
+   SMALL-SCREEN SAFETY
+   ===================================================== */
+.member {
+  max-width: 100%;            /* never wider than the screen */
+}
+.photos figure {
+  max-width: 100%;
+}
+@media (max-width: 30em) {
+  .photos figure {
+    width: 100%;              /* news photos use the full phone width */
+  }
+  .photos img {
+    height: auto;             /* show the whole photo, no cropping */
+  }
 }
