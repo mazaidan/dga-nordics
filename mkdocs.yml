@@ -41,6 +41,7 @@ plugins:
             About: Tentang Kami
             Vision & Mission: Visi & Misi
             Our Team: Tim Kami
+            Contact: Kontak
             News: Berita
             Articles: Artikel
             Gallery: Galeri
@@ -50,6 +51,7 @@ nav:
   - About:
     - Vision & Mission: about/vision-mission.md
     - Our Team: about/team.md
+    - Contact: about/contact.md
   - News: news.md
   - Articles: articles.md
   - Gallery: gallery.md
