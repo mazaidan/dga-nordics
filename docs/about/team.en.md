@@ -104,7 +104,7 @@ Born in Banda Aceh. Senior Scientist and Docent in AI technologies and systems e
 <details markdown>
 <summary>Read more</summary>
 
-[Martha Arbayani Zaidan](https://www.marthazaidan.com/biopic) was born in Banda Aceh. He is currently a Senior Scientist and Docent in AI technologies and systems engineering at the University of Helsinki, Finland, where he leads the research group Intelligent enviRonmental mOnitoring and aNalytics ([IRON](https://www.helsinki.fi/en/researchgroups/intelligent-environmental-monitoring-and-analytics/people)) and has secured more than €2.5 million in funding for its research activities. Before moving to Finland, he gained extensive research experience in the United Kingdom, the United States, and China. For DGAN, he looks after the website, publications, databases, and other IT-related matters.
+[Martha Arbayani Zaidan](https://www.marthazaidan.com/biopic) was born in Banda Aceh. He is currently a Senior Scientist and Docent (Adjunct Professor) in AI technologies and systems engineering at the University of Helsinki, Finland, where he leads the research group Intelligent enviRonmental mOnitoring and aNalytics ([IRON](https://www.helsinki.fi/en/researchgroups/intelligent-environmental-monitoring-and-analytics/people)) and has secured more than €2.5 million in funding for its research activities. Before moving to Finland, he gained extensive research experience in the United Kingdom, the United States, and China. For DGAN, he looks after the website, publications, databases, and other IT-related matters.
 
 
 </details>
