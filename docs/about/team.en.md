@@ -98,7 +98,7 @@ Research & Development
 🇫🇮 Finland
 { .country }
 
-Born in Banda Aceh. Senior Scientist in AI technologies and systems engineering at the University of Helsinki. Manages DGAN's publications and IT related business.
+Born in Banda Aceh. Senior Scientist and Docent in AI technologies and systems engineering at the University of Helsinki. Manages DGAN's publications and IT related business.
 { .bio-short }
 
 <details markdown>
