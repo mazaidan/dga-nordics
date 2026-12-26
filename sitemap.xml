@@ -50,6 +50,13 @@
         <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/about/vision-mission/"/>
     </url>
     <url>
+        <loc>https://mazaidan.github.io/dga-nordics/about/who-we-are/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/about/who-we-are/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/about/who-we-are/"/>
+    </url>
+    <url>
         <loc>https://mazaidan.github.io/dga-nordics/articles/malay-acehnese-heritage/</loc>
         <lastmod>2026-12-26</lastmod>
         <changefreq>daily</changefreq>
@@ -118,6 +125,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/about/vision-mission/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/about/vision-mission/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/id/about/who-we-are/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/about/who-we-are/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/about/who-we-are/"/>
     </url>
     <url>
         <loc>https://mazaidan.github.io/dga-nordics/id/articles/malay-acehnese-heritage/</loc>
