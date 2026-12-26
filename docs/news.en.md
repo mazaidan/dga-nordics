@@ -8,14 +8,10 @@ The DGAN board members and advisors live in different countries, so most of thei
 
 **In Helsinki**, Martha A. Zaidan met A. Barliansyah Saleh (Abar).
 
-<div class="photos" markdown>
-
-<figure markdown>
+<figure class="photo-single" markdown>
   ![Martha Zaidan and Abar in Helsinki](images/news/2026-00-silaturahim-DGA-pengurus/Martha-Abar.jpeg)
   <figcaption>Martha Zaidan and Abar</figcaption>
 </figure>
-
-</div>
 
 **In Stockholm**, Sayutinur met Martha Zaidan, Said Irfan, A. Barliansyah Saleh, and Abdul Razzak Ridhwan.
 
@@ -45,14 +41,10 @@ The DGAN board members and advisors live in different countries, so most of thei
 
 **In Oslo**, A. Barliansyah Saleh (Abar) met Abdul Razzak Ridhwan.
 
-<div class="photos" markdown>
-
-<figure markdown>
+<figure class="photo-single" markdown>
   ![Abar and Abdul Razzak in Oslo](images/news/2026-00-silaturahim-DGA-pengurus/Abar-AbdulRazzaq.jpeg)
   <figcaption>Abar and Abdul Razzak Ridhwan</figcaption>
 </figure>
-
-</div>
 
 ---
 
@@ -60,7 +52,7 @@ The DGAN board members and advisors live in different countries, so most of thei
 
 *18 November 2026*
 
-<figure markdown>
+<figure class="photo-single" markdown>
   ![Kenduri Laot](images/news/2026-11-kenduri-laut/kenduri-laut.jpeg)
   <figcaption>Khanduri Laot, Kuala Panteraja</figcaption>
 </figure>
@@ -75,7 +67,10 @@ DGAS supported the preservation and promotion of the traditional Acehnese mariti
 
 *18 September 2026*
 
-![Dr Kahlil Muchtar visiting the University of Helsinki](images/news/2026-12-comvislab-visit/visit.jpg){ width="400" }
+<figure class="photo-single" markdown>
+  ![Dr Kahlil Muchtar visiting the University of Helsinki](images/news/2026-12-comvislab-visit/visit.jpg)
+  <figcaption>Dr Kahlil Muchtar visiting the University of Helsinki</figcaption>
+</figure>
 
 Dr. Martha Arbayani Zaidan, a DGAS board member actively involved in research and education and currently working at the University of Helsinki, Finland, hosted a visiting researcher from Universitas Syiah Kuala, Aceh, Dr Kahlil Muchtar, Director of the Computer Vision Lab (COMVISLAB) and a lecturer in the Department of Electrical Engineering.
 
@@ -113,7 +108,7 @@ DGAS Secretary General, Mr A. Barliansyah Saleh, is very active in promoting Ind
 
 *July 2026*
 
-<figure markdown>
+<figure class="photo-single" markdown>
   ![Aceh band in Canada](images/news/2026-07-Aceh-band/Aceh-band.jpeg)
   <figcaption>Band Kebitbit from Aceh representing Indonesia through music in Toronto, Canada</figcaption>
 </figure>
@@ -121,7 +116,6 @@ DGAS Secretary General, Mr A. Barliansyah Saleh, is very active in promoting Ind
 The DGAS Chairman, Mr Sayutinur, contributed by facilitating communication with relevant parties to support the international promotion of the Acehnese band Keubitbit. This initiative helped the band secure an opportunity to perform at the Niagara Jazz Festival 2026 in Canada, one of North America's notable jazz and world music festivals. This was an important opportunity to introduce Acehnese music and cultural heritage to an international audience.
 
 [Source](https://www.acehstandar.com/news/keubitbit-guncang-kanada-bawa-marwah-aceh-ke-panggung-jazz-dunia/index.html)
-
 
 ---
 
@@ -170,7 +164,7 @@ Diaspora Global Aceh (DGAN) Treasurer, Mr Said Irfan, delivered a guest lecture 
 
 At the end of the session, the programme presented him with a plaque in appreciation of his contribution.
 
-<div class="photos wide" markdown>
+<div class="photos" markdown>
 
 <figure markdown>
   ![Said Irfan delivering a guest lecture at Universitas Indonesia](images/news/2025-08-MMUI/MMUI1.jpeg)
@@ -207,13 +201,9 @@ The Chairman of Diaspora Global Aceh (DGAN), Mr Sayutinur, was one of the speake
 
 The webinar brought together speakers and participants to discuss opportunities for bringing Indonesian coffee, including Arabica coffee from Aceh, to markets in Northern Europe. Through his participation, Mr Sayutinur shared the perspective of the Acehnese diaspora in the Nordic region and highlighted how the community can help connect producers in Indonesia with buyers abroad.
 
-<div class="photos" markdown>
-
 <figure class="photo-single" markdown>
   ![Speakers at the webinar on Indonesian Arabica coffee exports](images/news/2024-08-webminar/webminar.jpeg)
   <figcaption>The speakers of the webinar on Indonesian Arabica coffee exports to the Nordic and Baltic countries</figcaption>
 </figure>
-</div>
 
 ---
-
