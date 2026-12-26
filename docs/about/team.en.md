@@ -22,7 +22,7 @@ Born in Panteraja, Pidie Jaya, Aceh. Law graduate and Senior Marketing Staff mem
 <details markdown>
 <summary>Read more</summary>
 
-Sayutinur was born in Panteraja, Pidie Jaya, Aceh. He holds a law degree from Universitas Esa Unggul in Jakarta, Indonesia, and works as a Senior Marketing Staff member at JYSK (ICA Maxi). Alongside his career, he is committed to promoting Indonesian specialty coffee across Europe, with a particular focus on the Nordic market. He is also an advocate for the micro-scale creative economy in Aceh, supporting local entrepreneurs and creators. In his free time, he enjoys playing chess.
+Sayutinur was born in Panteraja, Pidie Jaya, Aceh. He holds a law degree from Universitas Esa Unggul in Jakarta, Indonesia, and works as a Senior Marketing Staff member at JYSK (ICA Maxi), speacialized in produtcs of mattresses and duvets. Alongside his career, he is committed to promoting Indonesian specialty coffee across Europe, with a particular focus on the Nordic market. He is also an advocate for the micro-scale creative economy in Aceh, supporting local entrepreneurs and creators. In his free time, he enjoys playing chess.
 
 </details>
 </div>
