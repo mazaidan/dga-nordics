@@ -158,6 +158,19 @@
   gap: 1rem;
   margin: 1rem 0 1.5rem;
 }
+/* Two larger photos side by side (use class="photos wide") */
+.photos.wide figure {
+  width: 380px;
+  max-width: 100%;
+}
+.photos.wide img {
+  height: 280px;
+}
+@media (max-width: 30em) {
+  .photos.wide img {
+    height: auto;
+  }
+}
 .photos figure {
   margin: 0;
   width: 240px;
