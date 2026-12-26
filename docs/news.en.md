@@ -1,6 +1,6 @@
 # News
 
-## [Website - Diaspora Global Aceh Nordics](news/archive-2024-2026.md)
+## [Website - Diaspora Global Aceh Nordics](news/2026-12-dgan-website.en.md)
 
 *26 December 2026*
 
