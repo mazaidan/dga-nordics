@@ -62,7 +62,7 @@ Treasurer
 🇸🇪 Sweden
 { .country }
 
-Short biography coming soon.
+Born in Jakarta. Technology and business leader in Ericsson, specializing in corporate strategy, business development, AI commercialization, and growth in global telecommunications.
 { .bio-short }
 
 <details markdown>
@@ -129,13 +129,13 @@ Social & Community Affairs
 🇳🇴 Norway
 { .country }
 
-Short biography coming soon.
+Born in Aceh. Director of the Al-Aminah Islamic Education Foundation, Bogor, Indonesia and Chairman of Majelis TASTAFI Europe. Serves as the key liaison uniting DGAN, the DGA Center, and the Nordic Acehnese diaspora.
 { .bio-short }
 
 <details markdown>
 <summary>Read more</summary>
 
-Full biography coming soon.
+Abdul Razaq Ridhwan was born in Aceh and serves as a DGAN advisor specializing in Religious Affairs as well as Social & Community Affairs. He is a graduate of Dayah (Pesantren) MUDI Mesjid Raya Samalanga and Universitas Islam Al-Aziziyah Indonesia (UNISAI) Samalanga. Alongside his work as the Director of the Al-Aminah Islamic Education Foundation, Bogor, Indonesia, and Chairman of Majelis TASTAFI Europe, his primary role at DGAN is to facilitate communication and foster strong ties between DGAN, the DGA Center, and Acehnese communities across the Nordic region.
 
 </details>
 </div>

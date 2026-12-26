@@ -1,8 +1,12 @@
 # Malay Is Part of Acehnese Heritage
 
-*By Martha Arbayani Zaidan · December 2026*
+By *Martha Arbayani Zaidan*
+<br>
+DGAN Advisor who loves history! 
+<br>
+*26 December 2026*
 
-For generations, conversations about identity in Aceh and the wider Malay-Indonesian world have sometimes drawn sharp lines between the Acehnese language (*Basa Acèh*), Malay (*Bahasa Melayu*), and the national language, Bahasa Indonesia. Yet when we look closely at history, inscriptions, and classical literature, those lines begin to blur.
+For generations, conversations about identity in Aceh and the wider Malay-Indonesian world have sometimes drawn sharp lines between the Acehnese language (*Bahsa Acèh*), Malay (*Bahasa Melayu*), and the national language, Bahasa Indonesia. Yet when we look closely at history, inscriptions, and classical literature, those lines begin to blur.
 
 To be clear, this is an argument about heritage rather than linguistics: Acehnese and Malay are distinct languages. But Malay as a written language of Islam, scholarship, and statecraft was shaped in no small part by Aceh, from the court of Samudra Pasai to the scholars of Aceh Darussalam. In that sense, Malay is part of the Acehnese heritage, and Acehnese people have every reason to claim it with pride.
 
