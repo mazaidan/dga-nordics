@@ -39,6 +39,7 @@ plugins:
           nav_translations:
             Home: Beranda
             About: Tentang Kami
+            Who We Are: Siapa Kami
             Vision & Mission: Visi & Misi
             Our Team: Tim Kami
             Contact: Kontak
@@ -49,6 +50,7 @@ plugins:
 nav:
   - Home: index.md
   - About:
+    - Who We Are: about/who-we-are.md
     - Vision & Mission: about/vision-mission.md
     - Our Team: about/team.md
     - Contact: about/contact.md

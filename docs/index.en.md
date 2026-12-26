@@ -9,5 +9,5 @@
 Welcome! We are the Acehnese diaspora community in the Nordic countries,
 connecting people, preserving culture, and supporting Aceh.
 
-[About us](about/vision-mission.md){ .md-button .md-button--primary }
+[Who we are](about/who-we-are.md){ .md-button .md-button--primary }
 [Latest news](news.md){ .md-button }
