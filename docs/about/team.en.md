@@ -1,3 +1,5 @@
+# Our Team
+
 ## Board
 
 <div class="board" markdown>
@@ -60,7 +62,6 @@ Advisor
 { .country }
 </div>
 
-
 <div class="member" markdown>
 ![Abdul Razaq Ridhwan](../images/abdul-razaq-ridhwan.jpg)
 
@@ -74,5 +75,21 @@ Advisor
 { .country }
 </div>
 
+</div>
+
+## Biographies
+
+<div class="bio" markdown>
+
+![Sayutinur](../images/sayutinur.jpg)
+
+<div class="bio-text" markdown>
+
+### Sayutinur
+*Chairperson*
+
+Sayutinur was born in Panteraja, Pidie Jaya, Aceh. He holds a degree from the Faculty of Law at Universitas Esa Unggul in Jakarta, Indonesia, and works as a Senior Marketing Staff member at JYSK (ICA Maxi). Alongside his career, he is dedicated to promoting Indonesian specialty coffee across Europe, with a particular focus on the Nordic market. He is also an advocate for the micro-scale creative economy in Aceh, supporting local entrepreneurs and creators. In his free time, he enjoys playing chess.
+
+</div>
 
 </div>
