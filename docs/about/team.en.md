@@ -88,19 +88,24 @@ Full biography coming soon.
 Advisor
 { .role }
 
-*Specialized in:* IT, Research & Development
+*Specialized in:* 
+<br>
+Information Technology
+<br>
+Research & Development
 { .specialty }
 
 🇫🇮 Finland
 { .country }
 
-Short biography coming soon.
+Born in Banda Aceh. Senior Scientist in AI technologies and systems engineering at the University of Helsinki, Finland. Manages DGAN's publications and IT related business.
 { .bio-short }
 
 <details markdown>
 <summary>Read more</summary>
 
-Full biography coming soon.
+Martha Arbayani Zaidan was born in Banda Aceh. He is currently a Senior Scientist in AI technologies and systems engineering at the University of Helsinki, Finland. Before moving to Finland, he gained extensive research experience in the UK, the US, and China. For DGAN, he looks after the website, publications, databases, and other IT-related matters.
+
 
 </details>
 </div>
@@ -114,7 +119,11 @@ Full biography coming soon.
 Advisor
 { .role }
 
-*Specialized in:* Religious Affairs and Social & Community Affairs
+*Specialized in:* 
+<br>
+Religious Affairs
+<br>
+Social & Community Affairs
 { .specialty }
 
 🇳🇴 Norway
