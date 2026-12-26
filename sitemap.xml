@@ -50,6 +50,27 @@
         <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/articles/malay-acehnese-heritage/"/>
     </url>
     <url>
+        <loc>https://mazaidan.github.io/dga-nordics/news/2026-12-dgan-website/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/news/2026-12-dgan-website/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/news/2026-12-dgan-website/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/news/archive-2024-2026/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/news/archive-2024-2026/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/news/archive-2024-2026/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/news/news/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/news/news/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/news/news/"/>
+    </url>
+    <url>
         <loc>https://mazaidan.github.io/dga-nordics/id/articles/</loc>
         <lastmod>2026-12-26</lastmod>
         <changefreq>daily</changefreq>
@@ -97,5 +118,26 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/articles/malay-acehnese-heritage/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/articles/malay-acehnese-heritage/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/id/news/2026-12-dgan-website/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/news/2026-12-dgan-website/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/news/2026-12-dgan-website/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/id/news/archive-2024-2026/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/news/archive-2024-2026/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/news/archive-2024-2026/"/>
+    </url>
+    <url>
+        <loc>https://mazaidan.github.io/dga-nordics/id/news/news/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="id" href="https://mazaidan.github.io/dga-nordics/id/news/news/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mazaidan.github.io/dga-nordics/news/news/"/>
     </url>
 </urlset>
