@@ -1,6 +1,6 @@
 <div style="text-align: center;" markdown>
 
-![DGAN logo](images/dgan-logo.png){ width="300" }
+![DGAN logo](images/logo/dgan-logo1.png){ width="500" }
 
 </div>
 

@@ -228,3 +228,11 @@
     width: 100%;
   }
 }
+
+
+
+/* Logo ---*/
+.md-header__button.md-logo img {
+  height: 3rem;
+  width: auto;
+}

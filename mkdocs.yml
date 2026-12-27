@@ -2,11 +2,11 @@ site_name: Diaspora Global Aceh - Nordics
 site_url: https://mazaidan.github.io/dga-nordics/
 theme:
   name: material
-  logo: images/dgan-logo.png
-  favicon: images/dgan-logo.png
+  logo: images/logo/dgan-logo1.png
+  favicon: images/logo/dgan-logo1.png
   palette:
-    primary: teal
-    accent: amber
+    primary: white
+    accent: blue
   features:
     - navigation.tabs
     - navigation.top
