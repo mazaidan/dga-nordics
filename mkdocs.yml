@@ -7,7 +7,7 @@ theme:
   favicon: images/logo/dgan-logo1.png
   palette:
     primary: white
-    accent: blue
+    accent: magenta
   features:
     - navigation.tabs
     - navigation.top
