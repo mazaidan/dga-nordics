@@ -9,10 +9,11 @@ From the tombstones of Samudra Pasai to Abdurrauf as-Singkili's Qur'anic comment
 
 [Read the article →](articles/Aceh-Malay.en.md)
 
-![Malay Archipelago](../images/articles/202612-AcehMalay/MalayArchipelago.jpg){ style="max-height: 320px; width: auto; margin: 0 auto; display: block;" }
+![Malay Archipelago](images/articles/202612-AcehMalay/MalayArchipelago.jpg){ style="max-height: 320px; width: auto; margin: 0 auto; display: block;" }
 
 <p style="text-align: center;"><em>	
 Eastern Islands or Malay Archipelago, by Walker, J. & C. (Engravers), & Baldwin and Cradock (Publishers). (1836).</em></p>
 
-Walker, J. & C. (Engravers), & Baldwin and Cradock (Publishers). (1836). Eastern Islands or Malay Archipelago [Map; Scale 1:11,000,000]. American Geographical Society Library Digital Map Collection, University of Wisconsin-Milwaukee Libraries. https://collections.lib.uwm.edu/digital/iiif/agdm/12548/full/full/0/default.jpg
-
+<!-- 
+Walker, J. & C. (Engravers), & Baldwin and Cradock (Publishers). (1836). Eastern Islands or Malay Archipelago [Map; Scale 1:11,000,000]. American Geographical Society Library Digital Map Collection, University of Wisconsin-Milwaukee Libraries. https://collections.lib.uwm.edu/digital/iiif/agdm/12548/full/full/0/default.jpg 
+-->

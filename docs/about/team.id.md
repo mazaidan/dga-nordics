@@ -68,7 +68,7 @@ Lahir di Jakarta. Pemimpin di bidang teknologi dan bisnis di Ericsson, dengan sp
 <details markdown>
 <summary>Selengkapnya</summary>
 
-Biografi lengkap segera hadir.
+ Said Irfan mempunyai akar keluarga yang kuat di Aceh. Beliau meraih gelar dari Universitas Indonesia dan TU Delft, serta membawa perspektif analitis dan berjiwa rekayasa ke komunitas DGAN. Di luar urusan pekerjaan, ia gemar lari maraton, traveling, dan mengikuti perkembangan teknologi baru—kebiasaan yang mencerminkan perpaduan antara akar Aceh dan wawasan global.
 
 </details>
 </div>
@@ -98,13 +98,13 @@ Penelitian dan Pengembangan
 🇫🇮 Finlandia
 { .country }
 
-Lahir di Banda Aceh. Senior Scientist dan Docent di bidang teknologi AI dan rekayasa sistem di Universitas Helsinki. Mengelola publikasi dan urusan terkait teknologi informasi di DGAN.
+Lahir di Banda Aceh. Senior Scientist dan Docent di bidang teknologi AI dan systems engineering di University of Helsinki. Mengelola publikasi dan urusan terkait dengan IT di DGAN.
 { .bio-short }
 
 <details markdown>
 <summary>Selengkapnya</summary>
 
-[Martha Arbayani Zaidan](https://www.marthazaidan.com/biopic) lahir di Banda Aceh. Saat ini ia menjabat sebagai Academy Research Fellow, Data Scientist, dan Docent (Adjunct Professor) di bidang teknologi AI dan rekayasa sistem di Universitas Helsinki, Finlandia, tempat ia memimpin kelompok riset Intelligent enviRonmental mOnitoring and aNalytics ([IRON](https://www.helsinki.fi/en/researchgroups/intelligent-environmental-monitoring-and-analytics/people)) dan telah memperoleh pendanaan lebih dari €2,5 juta untuk kegiatan penelitiannya. Sebelum pindah ke Finlandia, ia memiliki pengalaman penelitian yang luas di Inggris, Amerika Serikat, dan Tiongkok. Di DGAN, ia mengurus situs web, publikasi, basis data, serta urusan lain yang berkaitan dengan teknologi informasi.
+[Martha Arbayani Zaidan](https://www.marthazaidan.com/biopic) lahir di Banda Aceh. Saat ini ia menjabat sebagai Academy Research Fellow, Data Scientist, dan Docent (Adjunct Professor) di bidang teknologi AI dan systems engineering di University of Helsinki, Finlandia, tempat ia memimpin kelompok riset Intelligent enviRonmental mOnitoring and aNalytics ([IRON](https://www.helsinki.fi/en/researchgroups/intelligent-environmental-monitoring-and-analytics/people)) dan beliau telah memperoleh pendanaan riset lebih dari €2,5 juta untuk kegiatan penelitiannya. Sebelum pindah ke Finlandia, ia memiliki pengalaman penelitian yang luas di Inggris, Amerika Serikat, dan Tiongkok. Di DGAN, ia berkontribusi dalam pengembangan web, publikasi, basis data, serta urusan lain yang berkaitan dengan teknologi informasi.
 
 </details>
 </div>

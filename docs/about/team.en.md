@@ -68,7 +68,7 @@ Born in Jakarta. Technology and business leader in Ericsson, specializing in cor
 <details markdown>
 <summary>Read more</summary>
 
-Full biography coming soon.
+With deep family ties and heritage in Aceh, Said Irfan holds degrees from the University of Indonesia and TU Delft, bringing an analytical, engineering-minded perspective to the DGAN community. Outside his professional work, he channels his endurance and curiosity into marathon running, travel, and exploring emerging technologies—qualities that reflect a forward-looking bridge between Aceh's roots and global innovation.
 
 </details>
 </div>
