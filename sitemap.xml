@@ -57,6 +57,13 @@
         <xhtml:link rel="alternate" hreflang="id" href="https://www.acehdiasporanordics.org/id/about/who-we-are/"/>
     </url>
     <url>
+        <loc>https://www.acehdiasporanordics.org/articles/Aceh-Malay/</loc>
+        <lastmod>2026-12-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.acehdiasporanordics.org/articles/Aceh-Malay/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://www.acehdiasporanordics.org/id/articles/Aceh-Malay/"/>
+    </url>
+    <url>
         <loc>https://www.acehdiasporanordics.org/articles/malay-acehnese-heritage/</loc>
         <lastmod>2026-12-29</lastmod>
         <changefreq>daily</changefreq>
@@ -132,6 +139,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="id" href="https://www.acehdiasporanordics.org/id/about/who-we-are/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://www.acehdiasporanordics.org/about/who-we-are/"/>
+    </url>
+    <url>
+        <loc>https://www.acehdiasporanordics.org/id/articles/Aceh-Malay/</loc>
+        <lastmod>2026-12-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="id" href="https://www.acehdiasporanordics.org/id/articles/Aceh-Malay/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.acehdiasporanordics.org/articles/Aceh-Malay/"/>
     </url>
     <url>
         <loc>https://www.acehdiasporanordics.org/id/articles/malay-acehnese-heritage/</loc>
