@@ -6,4 +6,4 @@
 
 From the tombstones of Samudra Pasai to the Qur'anic commentary of Abdurrauf as-Singkili, Aceh helped shape the Malay language. This article explores what that means for Bahasa Indonesia today and for keeping Acehnese alive among younger generations abroad.
 
-[Read the article →](articles/malay-acehnese-heritage.md)
+[Read the article →](articles/Aceh-Malay.en.md)
