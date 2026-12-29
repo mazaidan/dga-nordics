@@ -54,7 +54,7 @@
 }
 .member summary {
   cursor: pointer;
-  color: var(--md-primary-fg-color);
+  color: var(--md-default-fg-color);
   font-weight: 600;
 }
 
