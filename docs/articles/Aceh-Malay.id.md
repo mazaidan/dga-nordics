@@ -1,6 +1,9 @@
 # Mengapa Bahasa Melayu Penting bagi Anak-Anak Aceh di Luar Negeri
 
 **Oleh: Martha Arbayani Zaidan**
+<br>
+Penasihat DGAN di bidang IT dan Riset & Teknologi, yang juga gemar membaca sejarah dan menulis sendiri artikel-artikel sejarah demi manfaat bagi komunitas.
+<br>
 
 ## Pendahuluan
 
@@ -16,11 +19,22 @@ Samudra Pasai, yang kini berada di Aceh Utara, merupakan salah satu kerajaan Isl
 
 Pertama, kronik sastra, seperti "Hikayat Raja-Raja Pasai", salah satu kronik Melayu tertua yang masih bertahan, mengisahkan pendirian dan sejarah Islam Samudra Pasai (Hill, 1960). Karya ini ditulis dalam Bahasa Melayu klasik dengan aksara Jawi (adaptasi dari alfabet Arab). Para peneliti masih memperdebatkan secara pasti kapan dan di mana karya ini disusun, dan naskah-naskah yang masih bertahan berasal dari abad-abad kemudian, tetapi teks ini tetap menjadi fondasi utama sastra Melayu awal (Sweeney, 1967). Beberapa halaman dalam aksara Jawi/Arab dan Latin ditunjukkan pada Gambar 1.
 
-![Halaman naskah beraksara Jawi (tipe Arab) (Or. 14350, f. 45v)](images/articles/202612-AcehMalay/Hikayat-Raja2-Pasai-Arab-Jawi.jpg)
-*Gambar 1a: Halaman naskah beraksara Jawi (tipe Arab) (Or. 14350, f. 45v) (British Library, 1797).*
+<div class="grid cards" markdown>
 
-![Versi romanisasi (aksara Latin)](images/articles/202612-AcehMalay/Hikayat-Raja2-Pasai.jpg)
-*Gambar 1b: Versi romanisasi / aksara Latin (Mead, 1914).*
+-   ![Gambar 1a: Halaman naskah beraksara Jawi (tipe Arab)](../images/articles/202612-AcehMalay/Hikayat-Raja2-Pasai-Arab-Jawi.jpg){ style="max-height: 260px; width: auto; margin: 0 auto; display: block;" }
+
+    <p style="text-align: center;"><em>Gambar 1a: Halaman naskah beraksara Jawi (tipe Arab) (Or. 14350, f. 45v) (British Library, 1797).</em></p>
+
+-   ![Gambar 1b: Versi romanisasi / aksara Latin](../images/articles/202612-AcehMalay/Hikayat-Raja2-Pasai.jpg){ style="max-height: 260px; width: auto; margin: 0 auto; display: block;" }
+
+    <p style="text-align: center;"><em>Gambar 1b: Versi romanisasi / aksara Latin (Mead, 1914).</em></p>
+
+</div>
+
+<p style="text-align: center;"><em>Gambar 1: Sumber visual untuk Hikayat Raja-Raja Pasai.</em></p>
+
+
+
 
 *Gambar 1: Sumber visual untuk Hikayat Raja-Raja Pasai.*
 
@@ -28,13 +42,19 @@ Kedua, batu nisan kerajaan, seperti prasasti Minye Tujoh, ditemukan di Aceh Utar
 Seperti ditunjukkan pada Gambar 2, prasasti ini terdiri dari dua batu nisan: satu memuat teks berbahasa Arab, dan yang lainnya memuat teks berbahasa Melayu dalam bentuk puisi (syair), ditulis dalam aksara Sumatra Kuno dan mengandung kosakata serapan dari bahasa Arab (van der Molen, 2008). Sebagian peneliti menganggapnya sebagai bukti paling awal dari *syair*, bentuk puisi tradisional Melayu. Prasasti ini merekam momen transisi budaya di Sumatra bagian utara, ketika pengaruh Islam mulai menggantikan pengaruh Hindu-Buddha sebelumnya.
 Kronik dan batu nisan Pasai menunjukkan bahwa Sumatra bagian utara memainkan peran penting dalam sejarah awal penulisan Bahasa Melayu Islam.
 
-![Bahasa Arab dan aksara Jawi (tipe Arab)](images/articles/202612-AcehMalay/TombSideA.png)
-*Gambar 2a: Bahasa Arab dan aksara Jawi (tipe Arab).*
+<div class="grid cards" markdown>
 
-![Bahasa Melayu dalam aksara Sumatra Kuno (tipe India)](images/articles/202612-AcehMalay/TombSideB.png)
-*Gambar 2b: Bahasa Melayu dalam aksara Sumatra Kuno (tipe India).*
+-   ![Gambar 2a: Bahasa Arab dan aksara Jawi (tipe Arab)](../images/articles/202612-AcehMalay/TombSideA.png){ style="max-height: 260px; width: auto; margin: 0 auto; display: block;" }
 
-*Gambar 2: Prasasti Minye Tujoh di bagian kepala makam ditulis dalam bahasa Arab dan aksara Jawi (tipe Arab), sedangkan yang di bagian kaki ditulis dalam bahasa Melayu pra-klasik dalam aksara Sumatra Kuno (tipe India), disalin dari van der Molen (2008) dan pertama kali didokumentasikan oleh Stutterheim (1936).*
+    <p style="text-align: center;"><em>Gambar 2a: Bahasa Arab dan aksara Jawi (tipe Arab).</em></p>
+
+-   ![Gambar 2b: Bahasa Melayu dalam aksara Sumatra Kuno (tipe India)](../images/articles/202612-AcehMalay/TombSideB.png){ style="max-height: 260px; width: auto; margin: 0 auto; display: block;" }
+
+    <p style="text-align: center;"><em>Gambar 2b: Bahasa Melayu dalam aksara Sumatra Kuno (tipe India).</em></p>
+
+</div>
+
+<p style="text-align: center;"><em>Gambar 2: Prasasti Minye Tujoh di bagian kepala makam ditulis dalam bahasa Arab dan aksara Jawi (tipe Arab), sedangkan yang di bagian kaki ditulis dalam bahasa Melayu pra-klasik dalam aksara Sumatra Kuno (tipe India), disalin dari van der Molen (2008) dan pertama kali didokumentasikan oleh Stutterheim (1936).</em></p>
 
 ## Abdurrauf as-Singkili dan Tafsir Al-Qur'an Lengkap Pertama dalam Bahasa Melayu
 
@@ -42,8 +62,10 @@ Kontribusi Aceh mencapai puncak intelektual di bawah Kesultanan Aceh Darussalam.
 
 Tonggak monumental dari tradisi ini adalah *Tarjuman al-Mustafid* karya Abdurrauf as-Singkili, yang dikenal di Aceh sebagai Syiah Kuala. Diselesaikan pada akhir abad ke-17, karya ini secara luas dianggap sebagai tafsir Al-Qur'an lengkap pertama dalam Bahasa Melayu, yang sebagian besar didasarkan pada *Tafsir al-Jalalayn* berbahasa Arab (Riddell, 1984). Dengan menerjemahkan dan menafsirkan teks suci ke dalam Bahasa Melayu, Abdurrauf membuat kajian Al-Qur'an dapat diakses oleh pembaca di seluruh Nusantara, dari Sumatra hingga Jawa, Kalimantan (Borneo), dan Semenanjung Melayu, serta memperkuat warisan Aceh sebagai pembentuk prosa Melayu klasik. Contoh salah satu versi naskahnya baru-baru ini ditemukan di Fakultas Teologi Universitas Uludag, Bursa (Solak, 2023), seperti ditunjukkan pada Gambar 3.
 
-![Halaman pembuka jilid kedua Tarjumān al-Mustafīd, 1884](images/articles/202612-AcehMalay/TarjumanAlMustafid.png)
-*Gambar 3: Halaman pembuka jilid kedua Tarjumān al-Mustafīd, 1884 (Solak, 2023).*
+
+![Halaman pembuka jilid kedua Tarjumān al-Mustafīd, 1884](../images/articles/202612-AcehMalay/TarjumanAlMustafid.png){ style="max-height: 320px; width: auto; margin: 0 auto; display: block;" }
+
+<p style="text-align: center;"><em>Figure 3: Opening pages of the second volume of Tarjumān al-Mustafīd, 1884 (Solak, 2023).</em></p>
 
 ## Merangkul Bahasa Indonesia Tanpa Rasa Bersalah
 
