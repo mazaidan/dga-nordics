@@ -2,7 +2,7 @@
 
 ## Diaspora Global Aceh - Nordics (DGAN)
 
-Diaspora Global Aceh - Nordics (DGAN) is a community organisation of Acehnese living in the Nordic region. We bring together **Acehnese, people of Acehnese descent, current or former residents of Aceh,** and **anyone else with a connection to Aceh** to build lasting bonds with one another, to preserve our religious and cultural heritage, and to contribute to Aceh from afar.
+Diaspora Global Aceh - Nordics (DGAN) is a community organisation of Acehnese living in the Nordic region. We bring together **Acehnese, people of Acehnese descent, current or former residents of Aceh** and **anyone else with a connection to Aceh** to build lasting bonds with one another, to preserve our religious and cultural heritage, and to contribute to Aceh from afar.
 
 ## Who are the Acehnese?
 
