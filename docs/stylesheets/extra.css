@@ -29,7 +29,7 @@
   margin-top: 0.8rem;
 }
 .member .role {
-  color: var(--md-primary-fg-color);
+  color: #1e293b; /* or var(--md-default-fg-color) */
   font-weight: 600;
 }
 .member .country {
