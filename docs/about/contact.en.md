@@ -8,6 +8,7 @@ We would love to hear from you. Whether you have a question, would like to join 
 
 [+46-721300077](https://wa.me/46721300077){ target="_blank" }
 
+<!--
 ## Email
 
 [info@your-organization.org](mailto:info@your-organization.org)
@@ -17,6 +18,8 @@ We would love to hear from you. Whether you have a question, would like to join 
 - [Facebook](https://www.facebook.com/your-page)
 - [Instagram](https://www.instagram.com/your-account)
 - [YouTube](https://www.youtube.com/@your-channel)
+
+-->
 
 ## Where to find us
 

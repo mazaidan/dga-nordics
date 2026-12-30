@@ -8,6 +8,8 @@ Kami senang mendengar dari Anda. Jika Anda memiliki pertanyaan, ingin bergabung 
 
 [+46-721300077](https://wa.me/46721300077){ target="_blank" }
 
+<!--
+
 ## Email
 
 [info@your-organization.org](mailto:info@your-organization.org)
@@ -17,6 +19,8 @@ Kami senang mendengar dari Anda. Jika Anda memiliki pertanyaan, ingin bergabung 
 - [Facebook](https://www.facebook.com/your-page)
 - [Instagram](https://www.instagram.com/your-account)
 - [YouTube](https://www.youtube.com/@your-channel)
+
+-->
 
 ## Lokasi
 

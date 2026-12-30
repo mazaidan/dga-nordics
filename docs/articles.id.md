@@ -1,6 +1,6 @@
 # Articles
 
-## [Malay Is Part of Acehnese Heritage](articles/malay-acehnese-heritage.md)
+## [Malay Is Part of Acehnese Heritage](articles/Aceh-Malay.id.md)
 
 *Martha Arbayani Zaidan · December 2026*
 

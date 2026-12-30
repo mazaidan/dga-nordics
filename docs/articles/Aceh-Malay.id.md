@@ -82,6 +82,24 @@ Negara-negara Nordik menawarkan contoh yang menginspirasi dalam cara mereka mend
 * Bahasa dipandang tidak hanya sebagai alat komunikasi, tetapi sebagai wadah identitas masyarakat adat, cara pandang dunia, dan ingatan leluhur.
 * Melalui pendidikan berbahasa Sámi, penyiaran media, parlemen Sámi, dan di beberapa tempat adanya "sarang bahasa" (*language nests*) untuk anak usia dini, generasi muda didorong untuk bangga berbicara dalam bahasa Sámi di samping bahasa mayoritas.
 
+<div class="grid cards" markdown>
+
+
+
+-   ![Peta bahasa-bahasa Sami](../images/articles/202612-AcehMalay/Saami-languages.png){ style="max-height: 260px; width: auto; margin: 0 auto; display: block;" }
+
+
+
+    <p style="text-align: center;"><em>Gambar 4a: Peta Bahasa-Bahasa Sámi (2023).</em></p>
+
+-   ![Suku Sami](../images/articles/202612-AcehMalay/SamiPeople.jpg){ style="max-height: 260px; width: auto; margin: 0 auto; display: block;" }
+
+    <p style="text-align: center;"><em>Gambar 4b: Suku Sámi paling dikenal dengan tradisi menggembala rusa kutub. Dagingnya dimanfaatkan sebagai bahan masakan, kulit dan bulunya diolah menjadi sepatu serta pakaian, sedangkan tanduk dan tulangnya dijadikan berbagai peralatan berguna maupun benda hias. Selain itu, suku Sámi juga terampil sebagai nelayan dan penggembala domba.</em></p>
+
+</div>
+
+<p style="text-align: center;"><em>Gambar 4: Suku Sámi adalah kelompok masyarakat adat yang berasal dari wilayah Sápmi, yang membentang di bagian utara Norwegia, Swedia, Finlandia, serta Semenanjung Kola di Rusia.</em></p>
+
 Keluarga-keluarga Aceh di diaspora dapat mengikuti semangat yang sama. Kebiasaan kecil sangat berarti: berbicara bahasa Aceh di rumah, berbagi lagu, cerita, dan resep bersama, serta menjaga percakapan rutin dengan kakek-nenek dan kerabat di Aceh. Menguasai Bahasa Indonesia menghormati sejarah Nusantara bersama kita; menjaga Bahasa Aceh tetap hidup melestarikan jiwa budaya kita yang khas, humor, puisi, dan ikatan langsung dengan para tetua kita.
 
 ## Kesimpulan

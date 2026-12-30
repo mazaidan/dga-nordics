@@ -1,6 +1,6 @@
 # Articles
 
-## [Why Malay Matters for Acehnese Children Abroad](articles/malay-acehnese-heritage.md)
+## [Why Malay Matters for Acehnese Children Abroad](articles/Aceh-Malay.en.md)
 
 *Written by Martha Arbayani Zaidan*
 
