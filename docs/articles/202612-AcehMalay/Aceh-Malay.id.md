@@ -2,12 +2,12 @@
 
 **Oleh: Martha Arbayani Zaidan**
 <br>
-*Penasihat DGAN di bidang TI dan Riset & Teknologi yang hobi membaca sejarah dan masih terus belajar menulisnya. Kali ini topiknya Bahasa Melayu—kebetulan Ibu saya dulu guru Bahasa Indonesia, yang tentu punya akar kuat dengan tradisi Bahasa Melayu.*
+*Penasihat DGAN di bidang TI dan Riset & Teknologi yang hobi membaca sejarah dan masih terus belajar menulisnya. Kali ini topiknya Bahasa Melayu, kebetulan Ibu saya dulu guru Bahasa Indonesia, yang tentu punya akar kuat dengan tradisi Bahasa Melayu.*
 <br>
 
 ## Pendahuluan
 
-Setelah sekian lama tinggal di perantauan, wajar bila sebagian anak-anak kita masih fasih berbahasa Aceh, sementara sebagian lainnya mulai kesulitan—atau bahkan tidak lagi menguasainya. Namun, memastikan mereka tetap dekat dan mampu berbahasa Melayu (termasuk Bahasa Indonesia) tidak kalah penting. Bukan semata karena jumlah penuturnya yang jauh lebih luas, melainkan karena Bahasa Melayu sendiri adalah bagian tak terpisahkan dari warisan Aceh.
+Setelah sekian lama tinggal di perantauan, wajar bila sebagian anak-anak kita masih fasih berbahasa Aceh, sementara sebagian lainnya mulai kesulitan, atau bahkan tidak lagi menguasainya. Namun, memastikan mereka tetap dekat dan mampu berbahasa Melayu (termasuk Bahasa Indonesia) tidak kalah penting. Bukan semata karena jumlah penuturnya yang jauh lebih luas, melainkan karena Bahasa Melayu sendiri adalah bagian tak terpisahkan dari warisan Aceh.
 
 Selama beberapa generasi, perbincangan soal identitas di Aceh maupun di dunia Melayu-Indonesia kerap menarik sekat yang tegas antara bahasa Aceh (Bahsa Acèh), Bahasa Melayu, dan Bahasa Indonesia. Padahal, catatan sejarah, prasasti kuno, dan naskah-naskah klasik justru menceritakan hal sebaliknya: Bahasa Melayu sejak lama hidup dan berkembang sebagai bahasa lisan sekaligus bahasa tulisan di tanah Aceh.
 
@@ -33,7 +33,6 @@ Pertama, kronik sastra seperti *Hikayat Raja-Raja Pasai*, salah satu kronik Mela
 
 <p style="text-align: center;"><em>Gambar 1: Sumber visual untuk Hikayat Raja-Raja Pasai.</em></p>
 
-*Gambar 1: Sumber visual untuk Hikayat Raja-Raja Pasai.*
 
 Kedua, batu nisan kerajaan, seperti prasasti Minye Tujoh yang ditemukan di Aceh Utara, menandai makam seorang putri kerajaan dan berasal dari akhir abad ke-14 (1380 atau 1389, bergantung pada pembacaan angka tahunnya). Seperti terlihat pada Gambar 2, kompleks nisan ini terdiri atas dua batu: satu beraksara dan berbahasa Arab, sedangkan yang lainnya memuat syair berbahasa Melayu dalam aksara Sumatra Kuno dengan kosakata serapan Arab (van der Molen, 2008). Sejumlah ahli memandangnya sebagai jejak paling awal *syair*, genre puisi tradisional Melayu. Prasasti ini menangkap masa peralihan budaya di Sumatra bagian utara, ketika corak Islam perlahan menggantikan pengaruh Hindu-Buddha.
 
@@ -100,7 +99,7 @@ Keluarga-keluarga Aceh di perantauan dapat meneladani semangat yang sama. Kebias
 
 ## Kesimpulan
 
-Bahasa Aceh, Bahasa Melayu, dan Bahasa Indonesia bukan saling bersaing, melainkan bertaut dalam kekerabatan dan kesinambungan. Dari batu nisan Samudra Pasai dan *Hikayat Raja-Raja Pasai* hingga *Tarjuman al-Mustafid* karya Abdurrauf as-Singkili, Aceh ikut membentuk bahasa yang kini menyatukan jutaan orang di Indonesia dan Asia Tenggara. Dengan merawat Bahasa Indonesia serta Bahasa Melayu sebagai jembatan sejarah, sambil terus menjaga Bahasa Aceh bagi generasi penerus—termasuk yang tumbuh di perantauan—kita menjaga utuh jati diri kita.
+Bahasa Aceh, Bahasa Melayu, dan Bahasa Indonesia bukan saling bersaing, melainkan bertaut dalam kekerabatan dan kesinambungan. Dari batu nisan Samudra Pasai dan *Hikayat Raja-Raja Pasai* hingga *Tarjuman al-Mustafid* karya Abdurrauf as-Singkili, Aceh ikut membentuk bahasa yang kini menyatukan jutaan orang di Indonesia dan Asia Tenggara. Dengan merawat Bahasa Indonesia serta Bahasa Melayu sebagai jembatan sejarah, sambil terus menjaga Bahasa Aceh bagi generasi penerus, termasuk yang tumbuh di perantauan, kita menjaga utuh jati diri kita.
 
 ## Referensi
 
