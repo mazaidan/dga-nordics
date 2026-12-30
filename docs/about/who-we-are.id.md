@@ -2,7 +2,7 @@
 
 ## Diaspora Global Aceh - Nordics (DGAN)
 
-Diaspora Global Aceh - Nordics (DGAN) adalah organisasi komunitas masyarakat Aceh yang tinggal di kawasan Nordik. Kami menyatukan orang Aceh dan keturunan Aceh untuk saling terhubung, melestarikan warisan agama dan budaya kita, serta berkontribusi bagi Aceh dari perantauan.
+Diaspora Global Aceh - Nordics (DGAN) adalah organisasi komunitas masyarakat Aceh yang tinggal di kawasan Nordik. Kami menyatukan **orang Aceh, keturunan Aceh, mereka yang sedang atau pernah tinggal di Aceh, serta siapa saja yang memiliki keterkaitan dengan Aceh** untuk saling mendukung dan saling terhubung dalam melestarikan warisan agama dan budaya kita, serta berkontribusi bagi Aceh dari perantauan.
 
 ## Siapa orang Aceh?
 

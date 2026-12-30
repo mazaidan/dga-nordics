@@ -5,7 +5,7 @@
 <div class="board" markdown>
 
 <div class="member chair" markdown>
-![Sayutinur](../images/team/sayutinur.jpg){ .fit-photo }
+![Sayutinur](../images/team/sayutinur.png){ .fit-photo }
 
 **Sayutinur**
 { .name }
@@ -104,7 +104,7 @@ Lahir di Banda Aceh. Senior Scientist dan Docent di bidang teknologi AI dan syst
 <details markdown>
 <summary>Selengkapnya</summary>
 
-[Martha Arbayani Zaidan](https://www.marthazaidan.com/biopic) lahir di Banda Aceh. Saat ini ia menjabat sebagai Academy Research Fellow, Data Scientist, dan Docent (Adjunct Professor) di bidang teknologi AI dan systems engineering di University of Helsinki, Finlandia, tempat ia memimpin kelompok riset Intelligent enviRonmental mOnitoring and aNalytics ([IRON](https://www.helsinki.fi/en/researchgroups/intelligent-environmental-monitoring-and-analytics/people)) dan beliau telah memperoleh pendanaan riset lebih dari €2,5 juta untuk kegiatan penelitiannya. Sebelum pindah ke Finlandia, ia memiliki pengalaman penelitian yang luas di Inggris, Amerika Serikat, dan Tiongkok. Di DGAN, ia berkontribusi dalam pengembangan web, publikasi, basis data, serta urusan lain yang berkaitan dengan teknologi informasi.
+[Martha Arbayani Zaidan](https://www.marthazaidan.com/biopic) lahir di Banda Aceh. Saat ini ia menjabat sebagai Academy Research Fellow, Data Scientist, dan Docent (Adjunct Professor) di bidang teknologi AI dan systems engineering di University of Helsinki, Finlandia, tempat ia memimpin grup riset Intelligent enviRonmental mOnitoring and aNalytics ([IRON](https://www.helsinki.fi/en/researchgroups/intelligent-environmental-monitoring-and-analytics/people)) dan mengelola pendanaan riset lebih dari €2,5 juta untuk kegiatan penelitiannya. Sebelum pindah ke Finlandia, ia memiliki pengalaman penelitian yang luas di Inggris, Amerika Serikat, dan Tiongkok. Di DGAN, ia berkontribusi dalam pengembangan web, publikasi, database, serta urusan lain yang berkaitan dengan teknologi informasi.
 
 </details>
 </div>
