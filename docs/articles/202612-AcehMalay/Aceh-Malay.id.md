@@ -1,4 +1,9 @@
-# Menjaga Bahasa Melayu dan Aceh di Tanah Rantau
+---
+image: https://www.acehdiasporanordics.org/images/articles/202612-AcehMalay/MalayArchipelago.jpg
+description: Dari batu nisan Samudra Pasai hingga tafsir Al-Qur'an karya Syekh Abdurrauf as-Singkili, Aceh turut berperan besar dalam perkembangan bahasa Melayu. Artikel ini mengajak diaspora Aceh untuk terus merawat penggunaan bahasa Melayu, termasuk bahasa Indonesia, sebagai bagian dari warisan budaya kita. Pada saat yang sama, kita dapat belajar dari negara-negara Nordik dalam mempertahankan budaya dan bahasa Sami, agar budaya serta bahasa Aceh tetap terjaga meski kita berada jauh di perantauan di Eropa.
+---
+
+# Melestarikan Bahasa Melayu dan Aceh di Tanah Rantau
 
 **Oleh: Martha Arbayani Zaidan**
 <br>
