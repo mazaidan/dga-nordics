@@ -4,7 +4,7 @@ We would love to hear from you. Whether you have a question, would like to join 
 
 ## WhatsApp
 
-**A Barliansyah Saleh** (*General Secretary*): [+47-93876772](https://wa.me/4793876772){ target="_blank" }
+**A Barliansyah Saleh** (*Secretary-General*): [+47-93876772](https://wa.me/4793876772){ target="_blank" }
 
 <!--
 ## Email
