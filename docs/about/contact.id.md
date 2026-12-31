@@ -4,9 +4,9 @@ Kami senang mendengar dari Anda. Jika Anda memiliki pertanyaan, ingin bergabung 
 
 ## WhatsApp
 
-**Sayutinur**, Ketua DGAN
+**A Barliansyah Saleh**, Sekretaris Jenderal
 
-[+46-721300077](https://wa.me/46721300077){ target="_blank" }
+[+47-93876772](https://wa.me/4793876772){ target="_blank" }
 
 <!--
 

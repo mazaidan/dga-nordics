@@ -4,9 +4,9 @@ We would love to hear from you. Whether you have a question, would like to join 
 
 ## WhatsApp
 
-**Sayutinur**, Chairman DGAN
+**A Barliansyah Saleh**, General Secretary
 
-[+46-721300077](https://wa.me/46721300077){ target="_blank" }
+[+47-93876772](https://wa.me/4793876772){ target="_blank" }
 
 <!--
 ## Email
