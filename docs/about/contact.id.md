@@ -4,9 +4,7 @@ Kami senang mendengar dari Anda. Jika Anda memiliki pertanyaan, ingin bergabung 
 
 ## WhatsApp
 
-**A Barliansyah Saleh**, Sekretaris Jenderal
-
-[+47-93876772](https://wa.me/4793876772){ target="_blank" }
+**A Barliansyah Saleh** (*Sekretaris Jenderal*): [+47-93876772](https://wa.me/4793876772){ target="_blank" }
 
 <!--
 
