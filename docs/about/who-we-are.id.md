@@ -39,7 +39,7 @@ Istilah *Skandinavia* lebih sempit, dan secara ketat hanya merujuk pada Denmark,
 
 ## Apa itu diaspora Aceh di kawasan Nordik?
 
-Diaspora adalah komunitas orang-orang yang memiliki tanah air yang sama tetapi tinggal di negara lain sambil tetap terhubung dengannya. Diaspora Aceh di kawasan Nordik terdiri dari orang Aceh dan keturunan Aceh yang tinggal di negara-negara Nordik, termasuk anak dan cucu yang tumbuh besar di sini.
+Diaspora adalah komunitas orang-orang yang memiliki tanah air yang sama tetapi tinggal di negara lain sambil tetap terhubung dengannya. Diaspora Aceh di kawasan Nordik terdiri dari **orang Aceh, keturunan Aceh, mereka yang sedang atau pernah tinggal di Aceh, serta siapa saja yang memiliki keterkaitan dengan Aceh** yang tinggal di negara-negara Nordik, termasuk anak dan cucu yang tumbuh besar di sini.
 
 Para anggota komunitas datang melalui jalan yang berbeda-beda: sebagai pelajar dan profesional, karena pekerjaan atau keluarga, dan sebagai orang-orang yang mencari keselamatan pada masa konflik di Aceh. Meskipun tersebar di beberapa negara dan jauh dari kampung halaman, kita tetap terhubung melalui keyakinan, bahasa, makanan, dan kenangan tentang Aceh, serta melalui pertemuan dan komunikasi daring.
 

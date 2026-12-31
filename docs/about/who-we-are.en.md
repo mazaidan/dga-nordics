@@ -39,7 +39,7 @@ The term *Scandinavia* is narrower, strictly referring to Denmark, Norway, and S
 
 ## What is the Aceh diaspora in the Nordics?
 
-A diaspora is a community of people who share a homeland but live in other countries while staying connected to it. The Aceh diaspora in the Nordics is made up of Acehnese and people of Acehnese descent who live in the Nordic countries, including the children and grandchildren who have grown up here.
+A diaspora is a community of people who share a homeland but live in other countries while staying connected to it. The Aceh diaspora in the Nordics is made up of **Acehnese, people of Acehnese descent, current or former residents of Aceh** and **everyone with a connection to Aceh** who live in the Nordic countries, including the children and grandchildren who have grown up here.
 
 Members of the community came by different paths: as students and professionals, for work or family, and as people seeking safety during the years of conflict in Aceh. Although we are spread across several countries and far from home, we stay connected through shared faith, language, food, and memories of Aceh, and through gatherings and online communication.
 

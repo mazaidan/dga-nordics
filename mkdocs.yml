@@ -3,6 +3,7 @@ site_url: https://www.acehdiasporanordics.org/
 # site_url: https://mazaidan.github.io/dga-nordics/
 theme:
   name: material
+  custom_dir: overrides
   logo: images/logo/dgan-logo1.png
   favicon: images/logo/dgan-logo1.png
   palette:
