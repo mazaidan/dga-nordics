@@ -1,6 +1,7 @@
 site_name: Diaspora Global Aceh - Nordics
 site_url: https://www.acehdiasporanordics.org/
 # site_url: https://mazaidan.github.io/dga-nordics/
+site_description: Connecting Acehnese, people of Acehnese descent, current or former residents, and friends of Aceh across the Nordic countries.
 theme:
   name: material
   custom_dir: overrides
