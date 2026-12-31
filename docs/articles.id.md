@@ -3,7 +3,7 @@
 
 <div class="grid cards" markdown>
 
--   ## [Menjaga Bahasa Melayu dan Aceh di Tanah Rantau](articles/202612-AcehMalay/Aceh-Malay.id.md)
+-   ## [Melestarikan Bahasa Melayu dan Aceh di Tanah Rantau](articles/202612-AcehMalay/Aceh-Malay.id.md)
 
     *Martha Arbayani Zaidan*
     <br>
